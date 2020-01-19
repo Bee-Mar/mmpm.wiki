@@ -33,7 +33,7 @@ $ which pip3          # if a file path is returned, you have it installed
 $ make
 ```
 
-Full Installation:
+**Full Installation:**
 
 ```sh
 $ sudo apt install python3 python3-pip -y
