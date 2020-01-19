@@ -1,1 +1,0 @@
-This wiki contains an overview of commands available in `MMPM` as well as other useful details
