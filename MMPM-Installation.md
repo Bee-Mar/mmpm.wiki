@@ -8,7 +8,12 @@
 ## TLDR; Gimme the one-liner
 
 ```sh
-$ sudo apt install python3 python3-pip -y && git clone https://github.com/Bee-Mar/mmpm.git && cd mmpm && make && echo "export PATH=$PATH:$HOME/.local/bin" >> $HOME/.bashrc
+$ sudo apt install python3 python3-pip -y && \
+      git clone https://github.com/Bee-Mar/mmpm.git && \
+      cd mmpm && \
+      make && \
+      echo "export PATH=$PATH:$HOME/.local/bin" >> $HOME/.bashrc && \
+      source ~/.bashrc
 ```
 
 ## Explanation
