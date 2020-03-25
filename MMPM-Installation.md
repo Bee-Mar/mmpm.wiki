@@ -4,20 +4,45 @@
 | ----------- | ------------------------------ |
 | `python3`   | `sudo apt install python3 -y`     |
 | `pip3`      | `sudo apt install python3-pip -y` |
+| `nginx`   | `sudo apt install nginx-full -y`     |
+| `curl`      | `sudo apt install curl -y` |
+| `nodejs`   | `curl -sL https://deb.nodesource.com/setup_10.x \| sudo -E bash -`     |
+| `npm`      | (comes bundled with `nodejs`) |
 
-## TLDR; Gimme the one-liner
+<i>The dependencies will be automatically installed for you, but your are welcome to install them in advance<i>
+
+## TLDR; Gimme the one-liner for the full install
 
 ```sh
-$ sudo apt install python3 python3-pip -y && \
-      git clone https://github.com/Bee-Mar/mmpm.git && \
+$ git clone https://github.com/Bee-Mar/mmpm.git && \
       cd mmpm && \
       make && \
       echo "export PATH=$PATH:$HOME/.local/bin" >> $HOME/.bashrc && \
       source ~/.bashrc
 ```
 
-## Long Winded Version
-Clone this repository anywhere you like (I prefer `$HOME/Downloads`), change into the `mmpm` directory, and execute `make` from a terminal. The required Python3 packages will be installed, and the command line program will be placed in `$HOME/.local/bin`. Assuming `$HOME/.local/bin` is already part of your `$PATH`, you'll be able to execute any of the `mmpm` commands described in the [MMPM Command Line Options](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Command-Line-Options) section. If you're not sure if `$HOME/.local/bin` is part of your `$PATH` variable, see below:
+## The Full Monty (CLI & GUI)
+
+- Clone the repo, `cd` into the `mmpm` directory, and run `make`
+- The installation process will take a while (somewhere between 20-35 minutes) on the RaspberrPi, so please be patient
+
+- **DO NOT run the MagicMirror while installing**, otherwise your Pi will overheat
+
+- <i>If you need to, place a fan in front of your Pi<i>
+
+- In the future, this will be available as a `.deb` package, and installation will less resource intensive
+
+## Just the CLI
+
+- Clone the repo, `cd` into the `mmpm` directory, and run `make cli`
+- The installation process still may take some time, so be patient 
+
+## Just the GUI
+
+- Installing the GUI without the CLI will not work, as the GUI relies on the CLI to operate
+
+## Requirements
+- `$HOME/.local/bin` must be in your `$PATH` to execute any of the `mmpm` commands described in the [MMPM Command Line Options](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Command-Line-Options) section. If you're unsure how to check your $PATH, see below.
 
 ```sh
 # check if $HOME/.local/bin is in $PATH
@@ -25,28 +50,23 @@ $ echo $PATH | grep -o "$HOME/.local/bin" # if any text is returned from this, t
 
 # only run this if nothing is returned
 $ echo "export PATH=$PATH:$HOME/.local/bin" >> ~/.bashrc
-```
 
-```sh
 # check for python3 installation
 $ which python3       # if a file path is returned, you have it installed
 
 # check for the installation of pip3
 $ which pip3          # if a file path is returned, you have it installed
-
-# execute inside the mmpm cloned repository
-$ make
 ```
 
 **Installation Notes:**
 
-Obviously, MagicMirror is required as well. If you do not have it installed, head over to [Magic Mirror](https://github.com/MichMich/MagicMirror)'s home page for instructions. Additionally, you can use `mmpm -M` to install `MagicMirror` from the CLI.
+- Obviously, MagicMirror is required as well. If you do not have it installed, head over to [Magic Mirror](https://github.com/MichMich/MagicMirror)'s home page for instructions. Additionally, you can use `mmpm -M` to install `MagicMirror` from the CLI.
 
-After executing `make` within the cloned repository, you may remove the folder for `mmpm`, since the executable will now be part of your `$PATH`.
+- After executing `make` within the cloned repository, you may remove the folder for `mmpm`, since the executable will now be part of your `$PATH`.
 
 ## Python3 Module Installation Issues
 
-If any of the required Python3 modules fail to install initially, you can attempt to install them
+- If any of the required Python3 modules fail to install initially, you can attempt to install them
 from the `apt` repository using the commands below. This should be a last resort, if any of them fail to install using `pip`.
 
 ```sh
