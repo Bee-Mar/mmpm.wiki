@@ -176,7 +176,7 @@ Description: Another short and sweet description
 
 ```
 
-## Removing the External Module Source with `--ext-module-src`
+## Removing the External Module Sources
 
 - An external module source can be removed by using `--ext-module-src` flag in conjunction with `-r` or `--remove`
 - The `--ext-module-src` must be at the end of the argument(s)
