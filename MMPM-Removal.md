@@ -1,5 +1,3 @@
-# Removing/Reinstalling Components of MMPM
-
 Within the cloned repo, you can execute any of the mostly self-explanatory `make` targets to remove or
 reinstall portions of the application
 
