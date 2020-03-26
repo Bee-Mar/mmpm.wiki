@@ -1,5 +1,3 @@
-# Log File Locations
-
 - During execution of the CLI, and GUI, log files are written in `~/.config/mmpm/log`
 - Please reference any details found in these files prior to creating a GitHub issue
 
