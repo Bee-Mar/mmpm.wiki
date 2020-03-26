@@ -11,6 +11,10 @@
 
 <i>The dependencies will be automatically installed for you, but your are welcome to install them in advance<i>
 
+## Linux Distros
+
+- Currently, the installation process is working under the assumption MagicMirror will be running on Raspbian, or some other Debian based distro. I'm planning on modifying the installation process soon to account for other distributions.
+
 ## TLDR; Gimme the one-liner for the full install
 
 ```sh
