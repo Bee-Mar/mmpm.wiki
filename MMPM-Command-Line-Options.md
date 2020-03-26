@@ -1,30 +1,19 @@
 ## `-h` or `--help`
 
-Displays the help message.
-
-```sh
-$ mmpm -h
-
-# Long form
-$ mmpm --help
-```
+- Takes no additional arguments
+- Displays help message to user
 
 ## `-u` or `--update`
 
-This command line option takes no additional arguments. The master branches of all currently installed modules are queried to determine if any new commits have been made, and returns a message indicating which modules have available updates.
-
-Example usage:
-
-```sh
-$ mmpm -u
-
-# Long form
-$ mmpm --update
-```
+- Takes no additional arguments
+- Does a `git fetch --dry-run` on **all** currently installed modules
+- If new commits have been made to any of the modules, the user is made aware
 
 ## `-U` or `--upgrade`
 
-This command line option may take one or more additional arguments. If no arguments are provided, **all** modules that have available updates will be upgraded. You may however upgrade specific modules by supplying the name of those modules as additional argument(s).
+- Takes additional arguments
+- You may specify specific names of modules as arguments
+- If no arguments are provided, **all** modules that have available updates will be upgraded
 
 Example usage:
 
@@ -42,62 +31,30 @@ $ mmpm --upgrade MMM-Simple-Swiper MMM-pages
 
 ## `-e` or `--enhance-mmpm`
 
-This command line option takes no additional arguments. The version available on the GitHub repo is
-checked against the one currently installed. If there is a newer version available, the user is
-prompted to install the newest version. If accepted, the repository is cloned, and the installation
-process is executed for the user.
-
-```sh
-$ mmpm -e
-
-# Long form
-$ mmpm --enhance-mmpm
-```
+- Takes no additional arguments
+- Checks the `MMPM` repository to see if a newer version is available for installation
+- If a newer version is found, the user is prompted to upgrade
 
 ## `-a` or `--all`
 
-This command line option takes no arguments, and displays the category, title, repository link, author, and description of each module currently available. For any field that does not have valid information, a string of `N/A` is displayed.
-
-Example usage:
-
-```sh
-# to view every single module available
-
-$ mmpm -a
-
-# Long form
-$ mmpm --all
-```
+- Takes no additional arguments
+- Displays all available MagicMirror modules in table format
 
 ## `-f` or `--force-refresh`
 
-This comamnd line option takes no arguments, and retrieves a new snapshot of the [MagicMirror 3rd Party Modules](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules). Once the new snapshot is retrieved, the function associated with displaying the snapshot details is called, and the timestamp and module count is displayed to the user.
-
-```sh
-$ mmpm -f
-
-# Long form
-$ mmpm --force-refresh
-```
+- Takes no additional arguments
+- Retrieves new snapshot of MagicMirror modules for user to query
 
 ## `-c` or `--categories`
 
-This command line option takes no arguments, and lists all category names found on [MagicMirror 3rd Party Modules](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules).
-
-```sh
-$ mmpm -c
-
-# Long form
-$ mmpm --categories
-```
+- Takes no additional arguments
+- Displays all categories of MagicMirror modules, along with count of modules available in each category
 
 ## `-s` or `--search`
 
-This command line option requires at least one argument. Without reading this section, the search functionality may seem slightly odd when first used. However, the actions are intentional.
-
-When a query is entered, first, an attempt to match the query to a category name is made. The search in this instance is case-sensitive. If no category name matches the query **exactly**, the search becomes non-case-sensitive, and attempts to match text within the _title_, _author_, or _description_ are made. If any one of those fields contains matching text, that module is returned as a search result. For any search query that contains more than one word, surround the text in quotation marks. This was done intentionally to prevent bombarding the user with large numbers of search results.
-
-When searching for a category name that is lengthy, it is best to list the categories using `mmpm -c` first, then copy and paste the **exact** category name into terminal. See the examples below:
+- Requires at least one addtional argument
+- If searching by category name, searches are case-sensitive
+- If searching for substring within a module title, author, or description, the search is not case-sensitive
 
 Example usage:
 
@@ -121,18 +78,15 @@ $ mmpm --search "FACIAL RECOGNITION"
 
 ## `-d` or `--snapshot-details`
 
-This command line option takes no arguments, and displays the details of the most recent MagicMirror 3rd Party Modules snapshot. The snapshot may be forcibly refreshed by executing `mmpm -f` or `mmpm --force-refresh` (see above).
-
-```sh
-$ mmpm -d
-
-# Long form
-$ mmpm --snapshot-details
-```
+- Takes no additional arguments
+- Displays basic details about the most recent MagicMirror modules snapshot
 
 ## `-i` or `--install`
 
-This command line option requires at least one argument. The spelling of the modules is case-sensitive, and each of the module names must be separated by at least one space. If any module name(s) contain a space, surround the name of the module in quotation marks.
+- Requires at least one additional argument
+- The name of the module(s) to install is case-sensitive
+- Since the installation process isn't standardized, no guarantees can be made about success, but it works most of the time
+- After installation, the MagicMirror config may need to be edited
 
 ```sh
 # install a single package
@@ -146,11 +100,10 @@ $ mmpm --install MMM-Facial-Recognition
 $ mmpm --install MMM-Simple-Swiper MMM-pages MMM-soccer
 ```
 
-Following the installation, there may be additional manual steps required. For example, resolving package version conflicts, running make within the module directory, etc. In the future, I plan on doing my best to automate the entire process, but again, baby steps.
-
 ## `-r` or `--remove`
 
-This command line option requires at least one argument, but may take more than one. The directories associated with the specified modules are removed from the `~/MagicMirror/modules` directory.
+- Requires at least one additional argument
+- Removes one or more module from user's module directory
 
 ```sh
 # remove one module at a time
@@ -168,27 +121,76 @@ MMM-pages MMM-Simple-Swiper MMM-Facial-Recognition
 # Long form
 $ mmpm -r MMM-soccer
 $ mmpm --remove MMM-pages MMM-Simple-Swiper MMM-Facial-Recognition
-
 ```
 
 ## `-l` or `--list-installed`
 
-This command line option takes no arguments, and lists all the modules you currently have installed within the `~/MagicMirror/modules` directory.
-
-```sh
-$ mmpm -l
-
-# Long form
-$ mmpm --list-installed
-```
+- Takes no additional arguments
+- Displays all currently installed modules in table format
 
 ## `-M` or `--magicmirrror`
 
-This option will execute the MagicMirror installer found on MagicMirror's GitHub page. It does not take any additional arguments.
+- Takes no additional arguments
+- Executes the installation script for MagicMirror
+- If MagicMirror is currently installed, it checks for updates to the repo
+
+## `-X` or `--add-ext-resource`
+
+- Takes no additional arguments
+- Prompts the user to provide a `Title`, `Author`, `Repository`, and `Description` for an external resource not listed in the MagicMirror 3rd Party Modules
+- Each external source must be uniquely named
+- The `Repository` ection allows for the user to specify additional target commands, such as cloning a repo then checking out a branch other than the master (see below)
+- There is no validation done for the provided `Repository`, so `MMPM` will not be able to handle resulting errors
+- This has also been tested with private repositories, and the use of `ssh` keys
+- A file named `~/.config/mmpm/mmpm-external-sources.json` will contain any additional resources
+- Once added, the external resource can be installed just like any other module
+- All external modules will be found under the category of "External Module Sources"
 
 ```sh
-$ mmpm -M
+# with specifying a branch
+$ mmpm -X
+Register external module source
 
-# Long form
-$ mmpm --magicmirror
+Title: A Uniquely Named Example External Module
+Author: John Doe
+Repository: https://github.com/Bee-Mar/mmpm.git -b develop # note this last portion
+Description: A short and sweet description
+
+# just a regular repo url
+$ mmpm --add-external-source
+Register external module source
+
+Title: Another Unique Module Name
+Author: Jane Doe
+Repository: https://github.com/some-github-user/some-repo.git
+Description: Another short and sweet description
+
+# using ssh keys
+$ mmpm --add-external-source
+Register external module source
+
+Title: Another Unique Module Name
+Author: Jane Doe
+Repository: git@github.com:some-ssh-keyed-user-user/some-repo.git
+Description: Another short and sweet description
+
 ```
+
+## Removing the External Module Source with `--ext-module-src`
+
+- An external module source can be removed by using `--ext-module-src` flag in conjunction with `-r` or `--remove`
+- The `--ext-module-src` must be at the end of the argument(s)
+
+```sh
+# just one external source
+$ mmpm -r "A Uniquely Named Example External Module" --ext-module-src
+
+# multiple external sources
+$ mmpm --remove "A Uniquely Named Example External Module" "Another Unique Module Name" --ext-module-src
+```
+
+## `-C` or `--magicmirror-config`
+
+- Takes no additional arguments
+- Attempts to open your MagicMirror config file using your `$EDITOR`
+- If the `$EDITOR` is not set, `nano` is used, and if `nano` is not installed, the `edit` command is useds
