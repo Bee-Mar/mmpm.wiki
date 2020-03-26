@@ -23,14 +23,10 @@ $ git clone https://github.com/Bee-Mar/mmpm.git && \
 
 ## The Full Monty (CLI & GUI)
 
-- Clone the repo, `cd` into the `mmpm` directory, and run `make`
+- **FIRST:** Stop <i>any</i> resource intensive applications (ie. MagicMirror). Otherwise, your Pi will overheat, run out of RAM, and/or swap space
+- **SECOND:** Ensure your RaspberryPi is being cooled very well. I'd even recommend directing a fan at your Pi
+- Finally, clone the repo, `cd` into the `mmpm` directory, and run `make`
 - The installation process will take a while (somewhere between 20-35 minutes) on the RaspberrPi, so please be patient
-
-- **DO NOT run the MagicMirror while installing**, otherwise your Pi will overheat
-
-- <i>If you need to, place a fan in front of your Pi<i>
-
-- In the future, this will be available as a `.deb` package, and installation will less resource intensive
 
 ## Just the CLI
 
