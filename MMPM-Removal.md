@@ -7,3 +7,10 @@ reinstall portions of the application
 - `reinstall` (reinstalls the CLI and GUI)
 - `reinstall-cli`
 - `reinstall-gui`
+
+Additionally, targets exist to perform similar actions using the source code of the web application.
+
+- `reinstall-from-src` (reinstalls CLI and GUI from source)
+- `reinstall-gui-from-src`
+- `reinstall-cli-from-src`
+- `reinstall-daemons`
