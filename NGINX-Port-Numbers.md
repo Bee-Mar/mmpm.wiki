@@ -25,7 +25,7 @@ If port `7892` is already in use:
 If port `7893` is already in use:
 
 1) Change line 37 of `configs/mmpm.conf` to use an unused port number > 1024
-2) Change line 28 of `configs/gen-mmpm-service.sh` to use the same port number chosen in the previous step
+2) Change line 28 of `scripts/gen-mmpm-service.sh` to use the same port number chosen in the previous step
 
 
 # Final Step
