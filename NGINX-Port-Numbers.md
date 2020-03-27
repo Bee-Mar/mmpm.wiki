@@ -30,4 +30,4 @@ If port `7893` is already in use:
 
 # Final Step
 
-Within the `mmpm` repository, run `make reinstall-gui`, to rebuild the web app, and reinstall the daemon services.
+Within the `mmpm` repository, run `make reinstall-from-src`, to rebuild the web app from source, and reinstall the daemon services.
