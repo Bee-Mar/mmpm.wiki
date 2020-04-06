@@ -7,6 +7,5 @@ If you choose to install MagicMirror in a location other than ~/MagicMirror, you
 export MMPM_MAGICMIRROR_ROOT=/home/$USER/path/to/MagicMirror
 
 # or equivalent
-
 export MMPM_MAGICMIRROR_ROOT=$HOME/path/to/MagicMirror
 ```
