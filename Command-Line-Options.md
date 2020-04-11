@@ -180,6 +180,7 @@ Description: Another short and sweet description
 
 - An external module source can be removed by using `--ext-module-src` flag in conjunction with `-r` or `--remove`
 - The `--ext-module-src` must be at the end of the argument(s)
+- Each of the external module sources must be unique
 
 ```sh
 # just one external source
@@ -193,4 +194,4 @@ $ mmpm --remove "A Uniquely Named Example External Module" "Another Unique Modul
 
 - Takes no additional arguments
 - Attempts to open your MagicMirror config file using your `$EDITOR`
-- If the `$EDITOR` is not set, `nano` is used, and if `nano` is not installed, the `edit` command is useds
+- If the `$EDITOR` is not set, `nano` is used, and if `nano` is not installed, the `edit` command is used
