@@ -2,7 +2,7 @@ MMPM creates two `systemd` daemon services that run automatically, and restart a
 
 ## `mmpm.service`
 
-This is the Gunicorn daemon responsible for serving the web-application
+This is the Gunicorn systemd daemon responsible for serving the web-application
 
 ## `mmpm-webssh.service`
 
