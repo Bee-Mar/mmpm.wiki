@@ -2,17 +2,18 @@
 
 For the curious, the `MagicMirror-modules-snapshot.json` file is stored in `~/.config/mmpm`
 
-This JSON file contains all the retrieved MagicMirror module data. `mmpm` takes snapshots of the [MagicMirror 3rd Party Modules](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules) every six hours, unless you force a refresh manually.
+This JSON file contains all the retrieved MagicMirror module data. `MMPM` takes snapshots of the [MagicMirror 3rd Party Modules](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules) every six hours, unless you force a refresh manually (see command line options for instructions).
 
-However, this is not a process that runs in the background. If a command utilizing the snapshot data is issued, and the snapshot is more than six hours old, a new one is taken.
+The refresh process does not run in the background. If a command utilizing the snapshot data is issued, and the snapshot is more than 24 hours hours old, a new one is taken.
 
 Manually editing this file is strongly discouraged.
 
 ## External Module Sources
 
-The external sources are saved in a file named `mmpm-external-sources.json`, again in `~/.config/mmpm`.
+The external sources are saved in a file named `mmpm-external-sources.json`, also in `~/.config/mmpm`.
 
 As before, manually editing this file is strongly discouraged.
+
 ## Log Files
 
 - During execution of the CLI, and GUI, log files are written in `~/.config/mmpm/log`
@@ -32,5 +33,5 @@ As before, manually editing this file is strongly discouraged.
 - Any record of requests made (ie. `GET`, `POST`, `DELETE`, etc) will be recorded in the
   `mmpm-gunicorn-access.log`
 - NGINX errors will be recorded in its own set of log files, commonly found in `/var/log/nginx`,
-  some of which may contain duplicate information
+  some of which may be duplicate information found in the Gunicorn log files.
  
