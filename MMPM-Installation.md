@@ -29,9 +29,8 @@ $ git clone https://github.com/Bee-Mar/mmpm.git && \
 
 - **First:** Stop <i>any</i> resource intensive applications (ie. MagicMirror). Otherwise, your Pi will overheat, run out of RAM, and/or swap space
 - **Second:** Stop any running `nginx` services, such as PiHole
-- **Third:** Ensure your RaspberryPi is being cooled very well. I'd even recommend directing a fan at your Pi
 - Finally, clone the repo, `cd` into the `mmpm` directory, and run `make`
-- The installation process will take a while (somewhere between 20-35 minutes) on the RaspberrPi, so please be patient
+- The installation process will take about 5-10 minutes, depending on how long each of the Python3 packages take to build
 
 ## Just the CLI
 
