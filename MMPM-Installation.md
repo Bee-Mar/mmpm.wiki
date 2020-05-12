@@ -25,6 +25,10 @@ $ git clone https://github.com/Bee-Mar/mmpm.git && \
       source ~/.bashrc
 ```
 
+## [khassel](https://github.com/khassel)'s Docker Image
+
+For information about and instructions for the community created Docker image, please refer to https://gitlab.com/khassel/mmpm
+
 ## The Full Monty (CLI & GUI)
 
 - **First:** Stop <i>any</i> resource intensive applications (ie. MagicMirror). Otherwise, your Pi will overheat, run out of RAM, and/or swap space
