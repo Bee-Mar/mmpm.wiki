@@ -62,8 +62,9 @@ Example usage:
 # this search will return all modules within the "Finance" category
 $ mmpm -s Finance
 
-# however, this search will return only modules that contain the term "finance" within the title, author, or description
-# which may return far fewer results than anticipated
+# however, this search will return only modules that contain the term "finance" 
+# within the title, author, or description  which may return far fewer
+# results than anticipated
 $ mmpm -s finance
 
 # when searching for modules within a category with a lengthy category name
