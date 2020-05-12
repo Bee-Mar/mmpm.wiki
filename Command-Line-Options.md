@@ -184,10 +184,10 @@ Description: Another short and sweet description
 
 ```sh
 # just one external source
-$ mmpm -r "Uniquely Named Module" --ext-module-src
+$ mmpm -r "Unique Name" --ext-module-src
 
 # multiple external sources
-$ mmpm --remove "Uniquely Named Module" "Another Uniquely Named Module" --ext-module-src
+$ mmpm --remove "Unique Name" "Another Unique Name" --ext-module-src
 ```
 
 ## `-C` or `--magicmirror-config`
