@@ -4,4 +4,4 @@ A contributor, [khassel](https://github.com/khassel), has created a Docker image
 
 https://gitlab.com/khassel/mmpm
 
-Please refer to the README associated for installation instructions.
+Please refer to their README for installation instructions.
