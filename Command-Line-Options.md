@@ -158,7 +158,7 @@ Repository: https://github.com/Bee-Mar/mmpm.git -b develop # note this last port
 Description: A short and sweet description
 
 # just a regular repo url
-$ mmpm --add-external-source
+$ mmpm --add-ext-module-source
 Register external module source
 
 Title: Another Unique Module Name
@@ -167,7 +167,7 @@ Repository: https://github.com/some-github-user/some-repo.git
 Description: Another short and sweet description
 
 # using ssh keys
-$ mmpm --add-external-source
+$ mmpm --add-ext-module-source
 Register external module source
 
 Title: Another Unique Module Name
