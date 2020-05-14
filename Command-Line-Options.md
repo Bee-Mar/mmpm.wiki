@@ -177,6 +177,30 @@ Description: Another short and sweet description
 
 ```
 
+- The external modules are stored in `~/.config/mmpm/mmpm-external-sources.json`
+- This file does not exist by default, and is only created manually by the user, or when first registering an external module
+- The format of the file is as follows, if you choose to populate this manually
+
+```js
+{
+  "External Module Sources": [
+    {
+      "Title": "<module title>",
+      "Repository": "<repo url>",
+      "Author": "<author>",
+      "Description": "<description>"
+    },
+    {
+      "Title": "<module title>",
+      "Repository": "<repo url>",
+      "Author": "<author>",
+      "Description": "<description>"
+    },
+    // and so on ...
+  ]
+}
+```
+
 ## Removing the External Module Sources
 
 - An external module source can be removed by using `--ext-module-src` flag in conjunction with `-r` or `--remove`
