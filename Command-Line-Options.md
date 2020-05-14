@@ -135,7 +135,7 @@ $ mmpm --remove MMM-pages MMM-Simple-Swiper MMM-Facial-Recognition
 - Executes the installation script for MagicMirror
 - If MagicMirror is currently installed, it checks for updates to the repo
 
-## `-X` or `--add-ext-resource`
+## `-X` or `--add-ext-module-src`
 
 - Takes no additional arguments
 - Prompts the user to provide a `Title`, `Author`, `Repository`, and `Description` for an external resource not listed in the MagicMirror 3rd Party Modules
