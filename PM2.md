@@ -1,6 +1,6 @@
 If you are controlling your MagicMirror via `pm2`, MMPM will look for a process specifically named `MagicMirror`. The reason for this, is the main installation script used by the community starts the MagicMirror using this process name. Eventually, there will be more flexibility in this setup.
 
-In order to conform the process name to this:
+In order to change process name to `MagicMirror`:
 
 (Assuming you're current process is named `mm`)
 
