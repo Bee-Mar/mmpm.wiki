@@ -31,19 +31,26 @@ For information about and instructions for the community created Docker image, p
 
 ## The Full Monty (CLI & GUI)
 
-- **First:** Stop <i>any</i> resource intensive applications (ie. MagicMirror). Otherwise, your Pi will overheat, run out of RAM, and/or swap space
-- **Second:** Stop any running `nginx` services, such as PiHole
-- Finally, clone the repo, `cd` into the `mmpm` directory, and run `make`
-- The installation process will take about 5-10 minutes, depending on how long each of the Python3 packages take to build
+- **First:** Stop any running `nginx` services, such as PiHole
+- Next, clone the repo, `cd` into the `mmpm` directory, and run `make`
+- The installation process may take about 5-10 minutes, depending on how long each of the Python3 packages take to build
+```sh
+$ git clone https://github.com/Bee-Mar/mmpm.git && cd mmpm && make
+```
 
 ## Just the CLI
 
 - Clone the repo, `cd` into the `mmpm` directory, and run `make cli`
-- The installation process still may take some time, so be patient 
+
+- The installation process may take about 5-10 minutes, depending on how long each of the Python3 packages take to build
+
+```sh
+$ git clone https://github.com/Bee-Mar/mmpm.git && cd mmpm && make cli
+```
 
 ## Just the GUI
 
-- Installing the GUI without the CLI will not work, as the GUI relies on the CLI to operate
+- **Installing the GUI without the CLI will not work**. The GUI relies on the CLI to operate
 
 ## Requirements
 - `$HOME/.local/bin` must be in your `$PATH` to execute any of the `mmpm` commands described in the [MMPM Command Line Options](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Command-Line-Options) section. If you're unsure how to check your $PATH, see below.
