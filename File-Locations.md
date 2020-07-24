@@ -1,37 +1,30 @@
-## MagicMirror Snapshots
+Manually editing any of the below files is **STRONGLY** discouraged.
 
-For the curious, the `MagicMirror-modules-snapshot.json` file is stored in `~/.config/mmpm`
+## MagicMirror Modules Database
 
-This JSON file contains all the retrieved MagicMirror module data. `MMPM` takes snapshots of the [MagicMirror 3rd Party Modules](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules) every six hours, unless you force a refresh manually (see command line options for instructions).
+For the curious, the `MagicMirror-3rd-party-packages-db.json` file is stored in `~/.config/mmpm`
 
-The refresh process does not run in the background. If a command utilizing the snapshot data is issued, and the snapshot is more than 24 hours hours old, a new one is taken.
+This JSON file contains all the retrieved MagicMirror module data. `MMPM` takes snapshots of the [MagicMirror 3rd Party Modules](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules) every 24 hours, unless you force a refresh manually (see command line options for instructions).
 
-Manually editing this file is strongly discouraged.
+Manually editing this file is **STRONGLY** discouraged.
 
-## External Module Sources
+## External Packages
 
-The external sources are saved in a file named `mmpm-external-sources.json`, also in `~/.config/mmpm`.
-
-As before, manually editing this file is strongly discouraged.
+The External Packages are saved in a file named `mmpm-external-packages.json`, also in `~/.config/mmpm`.
 
 ## Log Files
 
-- During execution of the CLI, and GUI, log files are written in `~/.config/mmpm/log`
-- Please reference any details found in these files prior to creating a GitHub issue
+Log data is written to `~/.config/mmpm/log/mmpm-cli-interface.log` for the CLI. NGINX/Gunicorn log
+data is written to `/var/log/nginx/mmpm-access.log` and `/var/log/nginx/mmpm-error.log`
 
 ### `mmpm-cli-interface.log`
 
 - This log file contains details captured during the execution of commands invoked by the CLI
-- The GUI also makes use of the commands found in the CLI, so errors during API execution will be
-  recorded here as well
+- The GUI also makes use of the commands found in the CLI, so errors during API execution will be recorded here as well
 
-### `mmpm-gunicorn-access.log` and `mmpm-gunicorn-error.log`
+### `/var/log/nginx/mmpm-access.log` and `/var/log/nginx/mmpm-error.log`
 
-- Gunicorn is the server responsible for running the web interface, which is then proxied by
-  `nginx`
-- Any errors encountered by the server will be recorded in the `mmpm-gunicorn-error.log`
-- Any record of requests made (ie. `GET`, `POST`, `DELETE`, etc) will be recorded in the
-  `mmpm-gunicorn-access.log`
-- NGINX errors will be recorded in its own set of log files, commonly found in `/var/log/nginx`,
-  some of which may be duplicate information found in the Gunicorn log files.
- 
+Gunicorn is the server responsible for running the web interface, which is then proxied by NGINX.
+Any errors encountered by the server will be recorded in the `mmpm-error.log`. Any record of
+requests made (ie. `GET`, `POST`, `DELETE`, etc) will be recorded in the `mmpm-access.log`
+
