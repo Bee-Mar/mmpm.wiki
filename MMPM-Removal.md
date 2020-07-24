@@ -1,16 +1,13 @@
-Within the cloned repo, you can execute any of the mostly self-explanatory `make` targets to remove or
-reinstall portions of the application
+Because MMPM is available on PyPI, you can remove the package with `pip`. 
 
-- `make uninstall` (uninstalls the CLI and GUI)
-- `make uninstall-gui`
-- `make uninstall-cli`
-- `make reinstall` (reinstalls the CLI and GUI)
-- `make reinstall-cli`
-- `make reinstall-gui`
+Before doing so, it is advised to remove the GUI first:
 
-Additionally, targets exist to perform similar actions using the source code of the web application.
+```sh
+mmpm uninstall --gui; pip3 uninstall -y mmpm
+```
 
-- `make reinstall-from-src` (reinstalls CLI and GUI from source)
-- `make reinstall-gui-from-src`
-- `make reinstall-cli-from-src`
-- `make reinstall-daemons`
+If you've installed MMPM from source, you can uninstall with the following command from the root of the cloned repository:
+
+```sh
+make uninstall-from-src
+```
