@@ -1,222 +1,517 @@
-## `-h` or `--help`
+# MMPM Subcommands
 
-- Takes no additional arguments
-- Displays help message to user
+# `search`
 
-## `-u` or `--update`
+Search for packages based on a single search term that may be enclosed within quotations, ie. `mmpm
+search news`, or `mmpm search 'Development / Core MagicMirror'`. The available `search` subcommand
+options may be combined for more precise filtering.
 
-- Takes no additional arguments
-- Does a `git fetch --dry-run` on **all** currently installed modules
-- If new commits have been made to any of the modules, the user is made aware
+### `--title-only` / `-t`
 
-## `-U` or `--upgrade`
-
-- Takes additional arguments
-- You may specify specific names of modules as arguments
-- If no arguments are provided, **all** modules that have available updates will be upgraded
-
-Example usage:
+Only displays the titles of the matching packages
 
 ```sh
-# upgrade every single currently installed module
-$ mmpm -U
-
-# upgrade specific modules
-$ mmpm -U MMM-Simple-Swiper MMM-pages
-
-# Long form
-$ mmpm --upgrade
-$ mmpm --upgrade MMM-Simple-Swiper MMM-pages
+$ mmpm search --title-only space # search for term in the title or description
+$ mmpm search -t "Utility / IOT / 3rd Party / Integration" # search by category name
 ```
 
-## `-e` or `--enhance-mmpm`
+### `--case-sensitive` / `-c`
 
-- Takes no additional arguments
-- Checks the `MMPM` repository to see if a newer version is available for installation
-- If a newer version is found, the user is prompted to upgrade
-
-## `-a` or `--all`
-
-- Takes no additional arguments
-- Displays all available MagicMirror modules in table format
-
-## `-f` or `--force-refresh`
-
-- Takes no additional arguments
-- Retrieves new snapshot of MagicMirror modules for user to query
-
-## `-c` or `--categories`
-
-- Takes no additional arguments
-- Displays all categories of MagicMirror modules, along with count of modules available in each category
-
-## `-s` or `--search`
-
-- Requires at least one addtional argument
-- If searching by category name, searches are case-sensitive
-- If searching for substring within a module title, author, or description, the search is not case-sensitive
-
-Example usage:
+By default, search is not case-sensitive. By using the `-c` option, the search-term casing is retained.
 
 ```sh
-# this search will return all modules within the "Finance" category
-$ mmpm -s Finance
-
-# however, this search will return only modules that contain the term "finance" 
-# within the title, author, or description  which may return far fewer
-# results than anticipated
-$ mmpm -s finance
-
-# when searching for modules within a category with a lengthy category name
-$ mmpm -s "Utility / IOT / 3rd Party / Integration"
-
-# searching for modules that contain the term "facial recognition"
-$ mmpm -s "facial recognition"
-
-# this will return the same results as the previous example
-$ mmpm --search "FACIAL RECOGNITION"
+$ mmpm search -c "Transport / Travel"
 ```
 
-## `-d` or `--snapshot-details`
+### `--exclude-local` / `-e`
 
-- Takes no additional arguments
-- Displays basic details about the most recent MagicMirror modules snapshot
-
-## `-i` or `--install`
-
-- Requires at least one additional argument
-- The name of the module(s) to install is case-sensitive
-- Since the installation process isn't standardized, no guarantees can be made about success, but it works most of the time
-- After installation, the MagicMirror config may need to be edited
+The `-e` option excludes locally installed packages from search results.
 
 ```sh
-# install a single package
-$ mmpm -i MMM-Facial-Recognition
-
-# or install multiple packages at once
-$ mmpm -i MMM-Simple-Swiper MMM-pages MMM-soccer
-
-# Long form
-$ mmpm --install MMM-Facial-Recognition
-$ mmpm --install MMM-Simple-Swiper MMM-pages MMM-soccer
+$ mmpm search --exclude-local soccer
+$ mmpm search -e "Voice Control" # all packages in the Voice Control category that aren't installed
 ```
 
-## `-r` or `--remove`
+# `install`
 
-- Requires at least one additional argument
-- Removes one or more module from user's module directory
+Install MagicMirror packages, the MagicMirror application itself, the MMPM GUI, or the MMPM
+MagicMirror module.
 
 ```sh
-# remove one module at a time
-$ mmpm -r MMM-soccer
+$ mmpm install MMM-Instagram2020 -y
 
-The following modules were successfully deleted:
-MMM-soccer
-
-# or remove multiple modules at once
-$ mmpm -r MMM-pages MMM-Simple-Swiper MMM-Facial-Recognition
-
-The following modules were successfully deleted:
-MMM-pages MMM-Simple-Swiper MMM-Facial-Recognition
-
-# Long form
-$ mmpm -r MMM-soccer
-$ mmpm --remove MMM-pages MMM-Simple-Swiper MMM-Facial-Recognition
+# You may also make use of command substitution
+$ mmpm install $(mmpm search -te news) -y
 ```
 
-## `-l` or `--list-installed`
+### `--yes` / `-y`
 
-- Takes no additional arguments
-- Displays all currently installed modules in table format
+MMPM will prompt you to confirm the installation of MagicMirror packages. If `-y` is supplied as an
+option, you will not be prompted for a response. `--yes` may be used only when installing MagicMirror
+packages.
 
-## `-M` or `--magicmirrror`
+### `--magicmirror`
 
-- Takes no additional arguments
-- Executes the installation script for MagicMirror
-- If MagicMirror is currently installed, it checks for updates to the repo
-
-## `-X` or `--add-ext-module-src`
-
-- Takes no additional arguments
-- Prompts the user to provide a `Title`, `Author`, `Repository`, and `Description` for an external resource not listed in the MagicMirror 3rd Party Modules
-- Each external source must be uniquely named
-- The `Repository` ection allows for the user to specify additional target commands, such as cloning a repo then checking out a branch other than the master (see below)
-- There is no validation done for the provided `Repository`, so `MMPM` will not be able to handle resulting errors
-- This has also been tested with private repositories, and the use of `ssh` keys
-- A file named `~/.config/mmpm/mmpm-external-sources.json` will contain any additional resources
-- Once added, the external resource can be installed just like any other module
-- All external modules will be found under the category of "External Module Sources"
+Install the MagicMirror application. This command calls the installation script
+found [here](https://raw.githubusercontent.com/sdetweil/MagicMirror_scripts/master/raspberry.sh).
 
 ```sh
-# with specifying a branch
-$ mmpm -X
-Register external module source
-
-Title: A Uniquely Named Example External Module
-Author: John Doe
-Repository: https://github.com/Bee-Mar/mmpm.git -b develop # note this last portion
-Description: A short and sweet description
-
-# just a regular repo url
-$ mmpm --add-ext-module-source
-Register external module source
-
-Title: Another Unique Module Name
-Author: Jane Doe
-Repository: https://github.com/some-github-user/some-repo.git
-Description: Another short and sweet description
-
-# using ssh keys
-$ mmpm --add-ext-module-source
-Register external module source
-
-Title: Another Unique Module Name
-Author: Jane Doe
-Repository: git@github.com:some-ssh-keyed-user-user/some-repo.git
-Description: Another short and sweet description
-
+$ mmpm install --magicmirror
 ```
 
-- The external modules are stored in `~/.config/mmpm/mmpm-external-sources.json`
-- This file does not exist by default, and is only created manually by the user, or when first registering an external module
-- The format of the file is as follows, if you choose to populate this manually
 
-```js
-{
-  "External Module Sources": [
-    {
-      "Title": "<module title>",
-      "Repository": "<repo url>",
-      "Author": "<author>",
-      "Description": "<description>"
-    },
-    {
-      "Title": "<module title>",
-      "Repository": "<repo url>",
-      "Author": "<author>",
-      "Description": "<description>"
-    },
-    // and so on ...
-  ]
-}
-```
+### `--autocomplete`
 
-## Removing the External Module Sources
-
-- An external module source can be removed by using `--ext-module-src` flag in conjunction with `-r` or `--remove`
-- The `--ext-module-src` must be at the end of the argument(s)
-- Each of the external module sources must be unique
+Install the tab-completion feature of the MMPM CLI. Your shell will be detected, and the appropriate
+options will be added to your shell configuration file. This feature works with `bash`, `zsh`,
+`fish`, and `tcsh`
 
 ```sh
-# just one external source
-$ mmpm -r "Unique Name" --ext-module-src
-
-# multiple external sources
-$ mmpm --remove "Unique Name" "Another Unique Name" --ext-module-src
+$ mmpm install --autocomplete
 ```
 
-## `-C` or `--magicmirror-config`
+Once executed, you will need to source your shell configuration to enable the autocompletion feature
 
-- Takes no additional arguments
-- Attempts to open your MagicMirror config file using your `$EDITOR`
-- If the `$EDITOR` is not set, `nano` is used, and if `nano` is not installed, the `edit` command is used
+### `--gui`
+
+The MMPM GUI can be installed using this subcommand. The installation process requires `sudo`
+permissions, and you will be prompted beforehand. The installation process involves copying NGINX,
+SystemD, and static JavaScript files into directories within `/etc` and `/var`, as well as
+initializing MMPM daemons.
+
+```sh
+$ mmpm install --gui
+```
+
+### `--as-module`
+
+In order to hide/show MagicMirror modules with MMPM, the MMPM MagicMirror module needs to be placed
+in your MagicMirror `modules` directory. This command option will do that for you by copying
+embedded files to their correct locations.
+
+```sh
+$ mmpm install --as-module
+```
+
+Once this command is executed, you'll need to add `{ module: "mmpm" }` to your MagicMirror's
+`modules` array in `config.js`, then restart MagicMirror
+
+# `remove`
+
+Remove locally installed MagicMirror modules, or the MMPM GUI.
+
+```sh
+$ mmpm remove -y MMM-ISS
+
+# command substitution is also usable here
+$ mmpm remove -y $(mmpm list -it) # to purge all installed modules
+```
+
+### `--yes` / `-y`
+
+MMPM will prompt you to confirm the removal of MagicMirror packages. If `-y` is supplied as an
+option, you will not be prompted for a response.
+
+### `--gui`
+
+Remove the MMPM GUI, all MMPM daemons, and configuration files associated with the web interface.
+
+```sh
+$ mmpm remove --gui
+```
+
+# `update`
+
+Check for upgrades available for each of the installed packages, MagicMirror, and MMPM itself. This
+subcommand takes no arguments
+
+```sh
+$ mmpm update
+```
+
+# `upgrade`
+
+Upgrade packages/applications that have available upgrades. If no upgrades are available, then
+nothing is executed. You may also supply the specific name of a package/application to upgrade.
+
+```sh
+$ mmpm upgrade -y # upgrade all packages/applications
+$ mmpm upgrade -y MMM-Gestures # upgrade only the MMM-Gestures package
+```
+
+### `--yes` / `-y`
+
+MMPM will prompt you to confirm the upgrade of MagicMirror packages. If `-y` is supplied as an
+option, you will not be prompted for a response.
+
+# `db`
+
+Refresh the database, show basic information about the number of modules, categories, and expiration
+date of the current data, and dump the database as formatted JSON.
+
+### `--refresh` / `-r`
+
+By default, MMPM will retrieve new data every 24 hours. By using the `--refresh` option, you can
+retrieve updated data on demand.
+
+```sh
+$ mmpm db -r # retrieves new list of 3rd Party modules from the MagicMirror wiki
+```
+
+### `--details` / `-d`
+
+Display when the database was last updated, when the database will be updated again, the number of
+package categories, and total number of packages available (excluding MMPM)
+
+```sh
+$ mmpm db -d
+```
+
+### `--dump`
+
+Pretty print the MMPM/MagicMirror database in JSON format to your console
+
+```sh
+$ mmpm db --dump
+```
+
+# `list`
+
+List available packages, installed packages, packages that have available upgrades, and the URI of the MMPM GUI (if installed)
+
+### `--all` / `-a`
+
+List all available packages in the MMPM/MagicMirror marketplace. Can be used with `-t`
+
+```sh
+$ mmpm list --all
+$ mmpm list -at
+```
+
+### `--exclude-local` / `-e`
+
+List all available packages in the MMPM/MagicMirror marketplace, excluding locally installed
+packages. Can be combined with `-t` to show the title only
+
+```sh
+$ mmpm list -e
+$ mmpm list -et
+```
+
+### `--installed` / `-i`
+
+List all installed packages. Can be combined with `-t` to show the title only
+
+```sh
+$ mmpm list -i
+$ mmpm list -it
+```
+
+### `--categories` / `-c`
+
+List all module category names. Can be combined with `-t` to show the title only
+
+```sh
+$ mmpm list -c
+$ mmpm list -ct
+```
+
+### `--title-only` / `-t`
+
+Display the title only of packages. Used in combination with `-i`, `-a`, `-e`, and/or `-c`
+
+### `--gui-url`  / `-g`
+
+Display the address of the MMPM GUI
+
+```sh
+$ mmpm list --gui-url
+```
+
+### `--upgradeable`
+
+List which packages/applications have upgrades available. Run `mmpm update` beforehand to ensure the
+output is up to date (patterned after `apt update`)
+
+```sh
+$ mmpm list --upgradeaable
+```
+
+# `open`
+
+Used to open MagicMirror, MagicMirror/MMPM configuration files, useful links like the MagicMirror Wiki and MMPM Wiki, or the MMPM GUI
+
+### `--config`
+
+Open the MagicMirror `config.js` in your default editor. If your `$EDITOR` environment variable is
+set, this will be used. Otherwise, `nano` is tried, and if not, the system `edit` command is called.
+
+```sh
+$ mmpm open --config
+```
+
+### `--css`
+
+Open the MagicMirror `custom.css` in your default editor. If your `$EDITOR` environment variable is
+set, this will be used. Otherwise, `nano` is tried, and if not, the system `edit` command is called.
+
+```sh
+$ mmpm open --css
+```
+
+### `--gui`
+
+Launch the MMPM GUI in the default browser MMPM is running on. If the display is not accessible,
+this will fail
+
+```sh
+$ mmpm open --gui
+```
+
+### `--magicmirror`
+
+Launch MagicMirror in the default browser MMPM is running on. If the display is not accessible, this
+will fail
+
+```sh
+$ mmpm open --magicmirror
+```
+
+### `--mm-wiki`
+
+Launch the MagicMirror Wiki in the default browser MMPM is running on. If the display is not
+accessible, this will fail
+
+```sh
+$ mmpm open --mm-wiki
+```
+
+### `--mmpm-wiki`
+
+Launch the MMPM Wiki in the default browser MMPM is running on. If the display is not
+accessible, this will fail
+
+```sh
+$ mmpm open --mmpm-wiki
+```
+
+### `--env`
+
+Open the MMPM `mmpm-env.json` environment variables file in your default editor. If your `$EDITOR` environment variable is
+set, this will be used. Otherwise, `nano` is tried, and if not, the system `edit` command is called.
+
+```sh
+$ mmpm open --env
+```
+
+# `show`
+
+Similar to `apt show`, `mmpm show` will display basic information about package(s) provided as
+arguments.
+
+```sh
+$ mmpm show MMM-NFL MMM-NHL
+
+# command substitution works here as well
+$ mmpm show $(mmpm search -et news)
+```
+
+### `--remote` / `-r`
+
+To show details about the number of issues, forks, stars, etc, use the `-r` option. This requests
+data from the appropriate remote API associated with the package.
+
+**NOTE**: GitHub's API is rate limited, and this will fail if too many requests are made in a given
+timespan
+
+```sh
+$ mmpm show --remote MMM-ScottishPremierLeague MMM-MyStandings
+```
+
+# `add-ext-pkg`
+
+Similar to `apt add-apt-repository`, the `mmpm add-ext-pkg` allows to you add additional packages to
+your database that are not found in the [MagicMirror 3rd Party Wiki](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules).
+Note, this does not install the package, it merely adds it to the database. To install the package,
+you'll need to run `mmpm install <name-of-newly-added-package>`
+
+The options below allow you to build a script to load many External Packages into the
+MMPM/MagicMirror database. If you do not supply any options, you will be prompted for the missing
+information.
+
+```sh
+# if you would like to fill the information via prompt
+$ mmpm add-ext-pkg
+
+# to populate the package in a single command
+$ mmpm add-ext-pkg \
+  -t "MMM-Rick-Roll" \
+  -a "Rick Astley" \
+  -r "https://github.com/RickAstley/MMM-Rick-Roll" \
+  -d "Never gonna give you up, never gonna let you down"
+
+# you can add private repositories and specific branches, note the --repo argument
+$ mmpm add-ext-pkg \
+  --title "MMM-Rick-Roll" \
+  --author "Rick Astley" \
+  --repo "git@github.com:RickAstley/MMM-Rick-Roll -b develop" \
+  --desc "Never gonna give you up, never gonna let you down"
+
+# then install
+$ mmpm install MMM-Rick-Roll -y
+```
+
+### `--title` / `-t`
+
+The title of the External Package
+
+### `--author` / `-a`
+
+The author of the External Package
+
+### `--repo` / `-r`
+
+The repository of the External Package
+
+### `--desc` / `-d`
+
+### `--remove`
+
+Remove the external package from the database. This is patterned after `apt add-apt-repository
+--remove`. If you have installed the package, use `mmpm remove` to uninstall the package prior to
+removing it from the database.
+
+```sh
+$ mmpm add-ext-pkg --remove MMM-Rick-Roll -y
+```
+
+### `--yes` / `-y`
+
+Only used when removing an External Package from the database.
+
+MMPM will prompt you to confirm the removal of the External Package. If `-y` is supplied as an
+option, you will not be prompted for a response.
+
+# `log`
+
+Display the MMPM log files.
+
+### `--cli` / `-c`
+
+Display only the MMPM CLI log files
+
+```sh
+$ mmpm log --cli
+```
+
+### `--gui` / `-g`
+
+Display only the MMPM GUI log files
+
+```sh
+$ mmpm log --gui
+```
+
+### `--tail` / `-t`
+
+Display the log files in real time. This works with `--cli` and `--gui`. If no additional option is
+given, both the CLI and GUI log files are displayed.
+
+```sh
+$ mmpm log --tail # displays the CLI and GUI logs in real time
+$ mmpm log --tail --cli # displays only the CLI log files in real time
+$ mmpm log --tail --gui # displays only the GUI log files in real time
+```
+
+### `--zip`
+
+Compress the log files into a single ZIP archive and place the file in your current directory.
+This is useful when creating an issue on the MMPM GitHub page. No additional arguments are accepted.
+
+```sh
+$ mmpm log --zip
+```
+
+# `mm-ctl`
+
+Check which modules are currently active, visible, or hidden. Modules may be hidden/shown through
+the `mm-ctl` subcommand, and MagicMirror may be started, stopped, or restarted. Additionally, the
+screen of the RaspberryPi may be rotated.
+
+**NOTE**: For the `--status`, `--hide` and `--show` options to work, the MMPM MagicMirror module **_must_** be
+installed. This can be done through `mmpm install --as-module`.
+
+### `--status`
+
+Display active modules and their hidden/visible status
+
+```sh
+$ mmpm mm-ctl --status
+```
+
+### `--hide`
+
+Hide module(s) based on their name. If the module is already hidden, nothing will happen.
+
+```sh
+$ mmpm mm-ctl --hide compliments clock
+```
+
+### `--show`
+
+Make module(s) visible based on their name. If the module is already visible, nothing will happen.
+
+```sh
+$ mmpm mm-ctl --show compliments clock
+```
+
+### `--start`
+
+Start MagicMirror
+
+The execution of this command varies depending on the value of the following environment variable names:
+
+- `MMPM_MAGICMIRROR_PM2_PROCESS_NAME`
+- `MMPM_MAGICMIRROR_DOCKER_COMPOSE_FILE`
+
+See the MMPM Environment Variables page for details.
+
+```sh
+$ mmpm mm-ctl --start
+```
+
+### `--stop`
+
+Stop MagicMirror
+
+The execution of this command varies depending on the value of the following environment variable names:
+
+- `MMPM_MAGICMIRROR_PM2_PROCESS_NAME`
+- `MMPM_MAGICMIRROR_DOCKER_COMPOSE_FILE`
+
+See the MMPM Environment Variables page for details.
+
+```sh
+$ mmpm mm-ctl --stop
+```
+
+### `--rotate`
+
+**NOTE**: Currently, RaspberryPi 3 is the only device supported. More devices may be added later.
+
+This option takes one of four possible values, `0`, `90`, `180`, or `270`
+
+These values are not relative to the current rotation, but instead relative to the initial, normal
+configuration. Once executed, you will have to restart your RaspberryPi for the changes to take
+effect.
+
+```sh
+$ mmpm mm-ctl --rotate 0
+$ mmpm mm-ctl --rotate 270
+```
+
+# `env`
+
+Execute this subcommand to display the current environment variable settings
+
+See [MMPM Environment Variables for details](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables)
