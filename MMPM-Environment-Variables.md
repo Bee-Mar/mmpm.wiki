@@ -11,7 +11,7 @@ Remember, you cannot put comments in `mmpm-env.json`, as JSON does not support t
 ## `MMPM_MAGICMIRROR_ROOT`
 
 Set this to the absolute path of the root directory of your MagicMirror
-installation, for example `/home/pi/MagicMirror`.
+installation, for example: `/home/pi/MagicMirror`
 
 If you have multiple MagicMirror installations on the same device, you can switch
 between them by modifying this value.
