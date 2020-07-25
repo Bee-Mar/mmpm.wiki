@@ -1,4 +1,4 @@
-Enabling the hide/show feature of MMPM requires the installation of the MMPM MagicMirror module, and an active connection between MMPM and MagicMirror.
+Enabling the hide/show and status of MagicMirror modules feature requires the installation of the MMPM MagicMirror module and an active connection between MMPM and MagicMirror.
 
 ### Make sure the value set for the `MMPM_MAGICMIRROR_URI` is correct
 
