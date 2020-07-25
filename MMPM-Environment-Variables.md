@@ -1,4 +1,4 @@
-You can view your current settings by running `mmpm env`, or opening the Control Center of the GUI. The variables can be changed by running `mmpm open --env`, or using Config Editor of the GUI.
+View your current settings by running `mmpm env`, and/or opening the Control Center of the GUI. The variables can be changed by running `mmpm open --env`, or using Config Editor of the GUI.
 
 The environment variables are defined in a JSON file named `~/.config/mmpm/mmpm-env.json` to allow for hot-reloading configuration changes in GUI.
 
