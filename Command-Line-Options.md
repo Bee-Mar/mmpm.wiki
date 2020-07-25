@@ -1,6 +1,6 @@
 # MMPM Subcommands
 
-# `--migrate`
+### `--migrate`
 
 Prior to MMPM version 2.01, "External Module Sources" was the database key for the packages manually added to your local database. In version 2.01, the key has been changed to "External Packages". In order to retain the data, the old version needs to be migrated. This only needs to be done once, but if you execute it multiple times, no harm will be done.
 
@@ -10,7 +10,7 @@ This will rename the key, and the file in which the "External Module Sources" we
 $ mmpm --migrate
 ```
 
-# `--version` / `-v`
+### `--version` / `-v`
 
 Display the version number of MMPM
 
@@ -18,7 +18,7 @@ Display the version number of MMPM
 $ mmpm --version
 ```
 
-# `--help` / `-h`
+### `--help` / `-h`
 
 Display the help message for MMPM
 
