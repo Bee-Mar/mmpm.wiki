@@ -541,3 +541,7 @@ $ mmpm mm-ctl --rotate 270
 Execute this subcommand to display the current environment variable settings
 
 See [MMPM Environment Variables for details](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables)
+
+```sh
+$ mmpm env
+```
