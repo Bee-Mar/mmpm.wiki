@@ -16,7 +16,7 @@ between them by modifying this value.
 
 Set this to the IP address of the MagicMirror installation, ie. `http://192.168.0.15:8080`. **Do not use the default `http://localhost:8080`**
 
-This environment variable is required to hide/show MagicMirror modules. See [this](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules) page for configuring the Status, Hide/Show feature.
+This environment variable is required to hide/show MagicMirror modules. See [this page](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules) for configuring the Status, Hide/Show feature.
 
 ## `MMPM_MAGICMIRROR_PM2_PROCESS_NAME`
 
