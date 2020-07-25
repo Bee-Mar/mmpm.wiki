@@ -19,4 +19,4 @@ sudo systemctl restart mmpm-webssh
 # etc ...
 ```
 
-The files can be found in `/usr/systemd/system/`
+The files can be found in `/etc/systemd/system/`
