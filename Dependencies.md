@@ -8,7 +8,7 @@
 
 ## Library Dependencies
 
-Any version locks (`==`) is due to older and newer versions causing undefined behavior in MMPM.
+Any version lock (`==`) is due to older and newer versions causing undefined behavior in MMPM.
 
 ```
 argcomplete>=1.11.1
