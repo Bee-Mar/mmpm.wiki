@@ -36,7 +36,7 @@ CLI with `mmpm install --as-module`
 ## `MMPM_MAGICMIRROR_PM2_PROCESS_NAME`
 
 If you are using `pm2` to manage the on/off state of MagicMirror, set this to the process name being
-used, ie `mm`, or `MagicMirror`. If you are not using `pm2`, leave this as an empty string.
+used. If you are not using `pm2`, leave this as an empty string.
 
 Do not set both `MMPM_MAGICMIRROR_PM2_PROCESS_NAME` and `MMPM_MAGICMIRROR_DOCKER_COMPOSE_FILE`. This
 will cause undefined behavior.
