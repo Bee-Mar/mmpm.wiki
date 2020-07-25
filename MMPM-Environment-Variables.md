@@ -14,22 +14,9 @@ between them by modifying this value.
 
 ## `MMPM_MAGICMIRROR_URI`
 
-Set this to the IP address of the MagicMirror installation, ie. `http://192.168.0.15:8080`.
+Set this to the IP address of the MagicMirror installation, ie. `http://192.168.0.15:8080`. **Do not use the default `http://localhost:8080`**
 
-**Do not use the default `http://localhost:8080`**
-
-This environment variable is required to hide/show MagicMirror modules.
-
-See [Status/Hide/Show](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules) for setup.
-
-If you are using MagicMirror with `docker-compose`, and attempting to hide/show or see the status of
-enabled modules, you will need to open MagicMirror in a browser at the `MMPM_MAGICMIRROR_URI`
-address to activate the websocket connection between MMPM and MagicMirror.
-
-Additionally, the `MMPM` MagicMirror module will need to be installed to activate this feature.
-
-The `MMPM` MagicMirror module can be installed from the Control Center on the GUI, or through the
-CLI with `mmpm install --as-module`
+This environment variable is required to hide/show MagicMirror modules. See [this](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules) page for configuring the Status, Hide/Show feature.
 
 ## `MMPM_MAGICMIRROR_PM2_PROCESS_NAME`
 
