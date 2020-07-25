@@ -20,7 +20,7 @@ between them by modifying this value.
 
 Set this to the IP address of the MagicMirror installation, ie. `http://192.168.0.15:8080`.
 
-**DO NOT USE THE DEFAULT `http://localhost:8080`**
+**Do not use the default `http://localhost:8080`**
 
 This environment variable is required to hide/show MagicMirror modules.
 
