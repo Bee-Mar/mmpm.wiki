@@ -2,7 +2,7 @@ List the environment variables in the CLI by running `mmpm env`. The variables c
 
 The environment variables are defined in a JSON file named `~/.config/mmpm/mmpm-env.json` to allow for hot-reloading configuration changes in GUI.
 
-Remember, you cannot put comments in `mmpm-env.json`, as JSON does not support them.
+Remember, you cannot put comments in `mmpm-env.json`.
 
 ## `MMPM_MAGICMIRROR_ROOT`
 
