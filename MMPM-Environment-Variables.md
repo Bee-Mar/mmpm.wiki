@@ -14,9 +14,9 @@ between them by modifying this value.
 
 ## `MMPM_MAGICMIRROR_URI`
 
-Set this to the IP address of the MagicMirror installation, ie. `http://192.168.0.15:8080`. **Do not use the default `http://localhost:8080`**
+Set this to the IP address of the device hosting MagicMirror, ie. `http://192.168.0.15:8080`. **Do not use the default `http://localhost:8080`**
 
-This environment variable is required to hide/show MagicMirror modules. See [this page](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules) for configuring the Status, Hide/Show feature.
+This environment variable is required to see the status of and hide/show MagicMirror modules. See [this page](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules) for configuring the Status, Hide/Show feature.
 
 ## `MMPM_MAGICMIRROR_PM2_PROCESS_NAME`
 
@@ -37,7 +37,7 @@ If you have installed MagicMirror using `docker-compose`, set this to the absolu
 If you are using the Docker/docker-compose version of MMPM, set this to `true`, otherwise, leave
 this `false` as shown in the examples below.
 
-If this is set to `true`, leave `MMPM_MAGICMIRROR_DOCKER_COMPOSE_FILE` and
+If this is set to `true`, set `MMPM_MAGICMIRROR_DOCKER_COMPOSE_FILE` and
 `MMPM_MAGICMIRROR_PM2_PROCESS_NAME` as empty strings.
 
 The MMPM Docker image cannot control MagicMirror through `docker-compose`, `pm2`, or `npm`.
