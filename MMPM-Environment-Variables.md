@@ -1,10 +1,8 @@
-Each of the below environment variables can be listed by executing `mmpm env` in terminal, or
-viewing them in the Control Center of the GUI. They may be edited by executing `mmpm open --env`, or
-in the Config Editor of the GUI.
+List the environment variables in the CLI by running `mmpm env`
 
-The environment variables are defined in a JSON file named `~/.config/mmpm/mmpm-env.json`, rather
-than using traditional shell environment variables. Setting these within a JSON file allows for the
-GUI to hot-reload configuration changes.
+Edit each of the variables in the CLI by running `mmpm open --env`, or in the Config Editor of the GUI.
+
+The environment variables are defined in a JSON file to allow for hot-reloading configuration changes in GUI.
 
 Remember, you cannot put comments in `mmpm-env.json`, as JSON does not support them.
 
