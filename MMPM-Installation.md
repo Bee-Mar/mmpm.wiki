@@ -30,7 +30,7 @@ $ echo "alias mmpm=~/.venv/bin/mmpm" >> ~/.bashrc
 $ source ~/.bashrc ~/.venv/bin/activate
 
 $ pip3 install mmpm
-$ mmpm install --gui # to install the GUI (needs sudo permissions)
+$ mmpm install --gui # to install the GUI (you will be prompted for sudo permissions)
 $ mmpm install --autocomplete # to install the CLI auto-completion feature
 $ mmpm install --as-module  # required to hide/show MagicMirror modules
 ```
@@ -41,7 +41,7 @@ The quickstart without a virtualenv:
 $ pip3 install --user --no-cache-dir mmpm
 $ echo "export PATH=$PATH:~/.local/bin >> ~/.bashrc" # you'll need to add ~/.local/bin to your $PATH, if it is not already
 $ source ~/.bashrc # only needed if you executed the previous command
-$ mmpm install --gui # to install the GUI (needs sudo permissions)
+$ mmpm install --gui # to install the GUI (you will be prompted for sudo permissions)
 $ mmpm install --autocomplete # to install the CLI auto-completion feature
 $ mmpm install --as-module  # required to hide/show MagicMirror modules
 ```
