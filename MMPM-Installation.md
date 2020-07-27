@@ -52,4 +52,4 @@ For information about and instructions for the community created Docker image, p
 
 **Installation Notes:**
 
-- Obviously, MagicMirror is required as well. If you do not have it installed, head over to [Magic Mirror](https://github.com/MichMich/MagicMirror)'s home page for instructions. Additionally, you can use `mmpm install --magicmirror` to install `MagicMirror` from the CLI.
+Obviously, MagicMirror is required as well. If you do not have it installed, head over to [Magic Mirror](https://github.com/MichMich/MagicMirror)'s home page for instructions. Additionally, you can use `mmpm install --magicmirror` to install `MagicMirror` from the CLI.
