@@ -4,6 +4,8 @@ Enabling the hide/show and status of MagicMirror modules feature requires the in
 
 You can check your current configuration in the CLI by running `mmpm env`, or in the Control Center of the GUI within the "Environment" section.
 
+See the definitions of the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables)
+
 `MMPM_MAGICMIRROR_URI` should be set to the IP address of the device hosting MagicMirror. _Do not leave this set to the default value_  `http://localhost:8080`. You can see an example below:
 
 ```json
