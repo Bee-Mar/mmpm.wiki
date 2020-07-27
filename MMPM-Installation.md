@@ -50,20 +50,6 @@ $ mmpm install --as-module  # required to hide/show MagicMirror modules
 
 For information about and instructions for the community created Docker image, please refer to https://gitlab.com/khassel/mmpm
 
-```sh
-# check if $HOME/.local/bin is in $PATH
-$ echo $PATH | grep -o "$HOME/.local/bin" # if any text is returned from this, then it means you're all set
-
-# only run this if nothing is returned
-$ echo "export PATH=$PATH:$HOME/.local/bin" >> ~/.bashrc
-
-# check for python3 installation
-$ which python3       # if a file path is returned, you have it installed
-
-# check for the installation of pip3
-$ which pip3          # if a file path is returned, you have it installed
-```
-
 **Installation Notes:**
 
 - Obviously, MagicMirror is required as well. If you do not have it installed, head over to [Magic Mirror](https://github.com/MichMich/MagicMirror)'s home page for instructions. Additionally, you can use `mmpm install --magicmirror` to install `MagicMirror` from the CLI.
