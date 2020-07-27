@@ -20,15 +20,8 @@ The quickstart guide using a virtualenv:
 ``` sh
 $ pip3 install --user virtualenv
 $ python3 -m venv ~/.venv
-
-# OPTION 1: you can add the venv to your PATH
 $ echo "export PATH=$PATH:~/.venv/bin" >> ~/.bashrc
-
-# OPTION 2: create an alias, but DO NOT
-$ echo "alias mmpm=~/.venv/bin/mmpm" >> ~/.bashrc
-
 $ source ~/.bashrc; source ~/.venv/bin/activate
-
 $ pip3 install mmpm
 $ mmpm install --gui # to install the GUI (you will be prompted for sudo permissions)
 $ mmpm install --autocomplete # to install the CLI auto-completion feature
