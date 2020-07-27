@@ -6,7 +6,7 @@ You can check your current configuration in the CLI by running `mmpm env`, or in
 
 See the definitions of the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables)
 
-`MMPM_MAGICMIRROR_URI` should be set to the IP address of the device hosting MagicMirror. _Do not leave this set to the default value_  `http://localhost:8080`. You can see an example below:
+`MMPM_MAGICMIRROR_URI` should be set to the IP address of the device hosting MagicMirror (which should also be the same device you installed MMPM on). _Do not leave this set to the default value_  `http://localhost:8080`. You can see an example below:
 
 ```json
 {
