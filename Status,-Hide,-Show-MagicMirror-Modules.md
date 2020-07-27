@@ -45,7 +45,7 @@ Once the MMPM MagicMirror module is installed, you will need to add it to the mo
 
 ### Make sure the MagicMirror `ipWhitelist` is correct
 
-The `ipWhitelist` within `config/config.js` should either be an empty array, contain the specific IP address of the devices you want to connect. You can see an example below of valid configurations.
+The `ipWhitelist` within `config/config.js` should either be an empty array or contain the specific IP address of the devices you want to connect. You can see an example below of valid configurations.
 
 ```js
 var config = {
