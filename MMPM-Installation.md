@@ -27,7 +27,7 @@ $ echo "export PATH=$PATH:~/.venv/bin" >> ~/.bashrc
 # OPTION 2: create an alias, but DO NOT
 $ echo "alias mmpm=~/.venv/bin/mmpm" >> ~/.bashrc
 
-$ source ~/.bashrc ~/.venv/bin/activate
+$ source ~/.bashrc; source ~/.venv/bin/activate
 
 $ pip3 install mmpm
 $ mmpm install --gui # to install the GUI (you will be prompted for sudo permissions)
