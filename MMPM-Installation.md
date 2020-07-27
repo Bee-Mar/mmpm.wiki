@@ -41,7 +41,7 @@ $ mmpm install --as-module  # required to hide/show MagicMirror modules
 
 **After MMPM is installed, you should configure the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables)**
 
-## [khassel](https://github.com/khassel)'s Docker Image
+## [khassel](https://github.com/khassel)'s [Docker Image](https://hub.docker.com/r/karsten13/mmpm/)
 
 For information about and instructions for the community created Docker image, please refer to https://gitlab.com/khassel/mmpm
 
