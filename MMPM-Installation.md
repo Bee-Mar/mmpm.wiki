@@ -24,7 +24,9 @@ $ python3 -m venv ~/.mmpm-venv
 $ source ~/.mmpm-venv/bin/activate
 ```
 
-Installing MMPM (_this is the same with or without a virtualenv_):
+Installing MMPM:
+
+(_this is the same with or without a virtualenv_)
 
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
