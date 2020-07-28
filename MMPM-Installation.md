@@ -18,18 +18,18 @@ Using a virtualenv is **STRONGLY** recommended.
 The quickstart guide for creating a virtualenv:
 
 ``` sh
-pip3 install virtualenv --upgrade
-python3 -m venv ~/.venv
-source ~/.venv/bin/activate
+$ pip3 install virtualenv --upgrade
+$ python3 -m venv ~/.venv
+$ source ~/.venv/bin/activate
 ```
 
 Installing MMPM:
 
 ``` sh
-pip3 install --upgrade --no-cache-dir mmpm
-mmpm install --gui # installs the MMPM web interface
-mmpm install --autocomplete # installs the CLI auto-completion feature
-mmpm install --as-module  # required to hide/show MagicMirror modules
+$ pip3 install --upgrade --no-cache-dir mmpm
+$ mmpm install --gui # installs the MMPM web interface
+$ mmpm install --autocomplete # installs the CLI auto-completion feature
+$ mmpm install --as-module  # required to hide/show MagicMirror modules
 ```
 
 **After MMPM is installed, configure the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables)**
