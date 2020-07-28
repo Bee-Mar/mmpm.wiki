@@ -8,7 +8,7 @@ $ mmpm remove --gui; pip3 uninstall -y mmpm
 
 If you installed MMPM within a virtualenv:
 
-(This is assuming you named your virtualenv `mmpm-venv`, and created it at `~/mmpm-venv`. Replace the path and name as needed.)
+(Assuming you named your virtualenv `mmpm-venv`, and created it at `~/mmpm-venv`. Replace the path and name as needed.)
 ```sh
 
 $ source ~/venv/bin/activate
