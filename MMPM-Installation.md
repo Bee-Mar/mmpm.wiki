@@ -22,7 +22,7 @@ $ pip3 install --user virtualenv
 $ python3 -m venv ~/.venv
 $ source ~/.venv/bin/activate
 $ pip3 install mmpm
-$ mmpm install --gui # to install the GUI (you will be prompted for sudo permissions)
+$ mmpm install --gui
 $ mmpm install --autocomplete # to install the CLI auto-completion feature
 $ mmpm install --as-module  # required to hide/show MagicMirror modules
 ```
