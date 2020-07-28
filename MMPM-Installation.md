@@ -29,7 +29,7 @@ $ python3 -m venv ~/mmpm-venv
 $ source ~/mmpm-venv/bin/activate
 ```
 
-Installing MMPM:
+**Installing MMPM:**
 
 (_this is the same with or without a virtualenv_)
 
