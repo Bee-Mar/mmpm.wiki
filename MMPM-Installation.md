@@ -2,14 +2,15 @@
 
 | Name        | Installation Command           |
 | ----------- | ------------------------------ |
-| `python3`   | `sudo apt install python3 -y`     |
 | `pip3`      | `sudo apt install python3-pip -y` |
 | `nginx`   | `sudo apt install nginx-full -y`     |
 | `curl`      | `sudo apt install curl -y` |
 | `nodejs`   | `curl -sL https://deb.nodesource.com/setup_10.x \| sudo -E bash -`     |
 | `npm`      | (comes bundled with `nodejs`) |
 
-Python `>= 3.7` is a hard dependency. If you do not have Python3.7 installed, it will fail, and you will receive an error saying there is no package available for your version of Python.
+Python `>= 3.7` is a hard dependency. If you do not have Python3.7 or greater installed, installation will fail.
+
+If you do not have Python3.7, you can reference [this article](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu) from PhoenixNAP for installation instructions.
 
 ## TLDR; How do I install it?
 
@@ -23,7 +24,7 @@ $ python3 -m venv ~/.mmpm-venv
 $ source ~/.mmpm-venv/bin/activate
 ```
 
-Installing MMPM (this is the same with or without a virtualenv):
+Installing MMPM (_this is the same with or without a virtualenv_):
 
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
