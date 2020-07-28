@@ -356,33 +356,43 @@ $ mmpm show --remote MMM-ScottishPremierLeague MMM-MyStandings
 
 # `add-ext-pkg`
 
-Similar to `apt add-apt-repository`, the `mmpm add-ext-pkg` allows to you add additional packages to
-your database that are not found in the [MagicMirror 3rd Party Wiki](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules).
-Note, this does not install the package, it merely adds it to the database. To install the package,
-you'll need to run `mmpm install <name-of-newly-added-package>`
+See [MMPM External Packages](https://github.com/Bee-Mar/mmpm/wiki/MMPM-External-Packages) for more details.
 
-The options below allow you to build a script to load many External Packages into the
-MMPM/MagicMirror database. If you do not supply any options, you will be prompted for the missing
-information.
+Add private or public packages to your local database not found in the [MagicMirror 3rd Party Wiki](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules).
+
+If no arguments are provided, you will be prompted for the required information.
 
 ```sh
-# if you would like to fill the information via prompt
+# if you would like to fill the information via prompts
 $ mmpm add-ext-pkg
+```
 
+Providing the title, author, repository, and/or description you command line option.
+
+```sh
 # to populate the package in a single command
 $ mmpm add-ext-pkg \
   -t "MMM-Rick-Roll" \
   -a "Rick Astley" \
   -r "https://github.com/RickAstley/MMM-Rick-Roll" \
   -d "Never gonna give you up, never gonna let you down"
+```
 
-# you can add private repositories and specific branches, note the --repo argument
+You can add private repositories and specific branches, note the `--repo` argument.
+
+```sh
+
 $ mmpm add-ext-pkg \
   --title "MMM-Rick-Roll" \
   --author "Rick Astley" \
   --repo "git@github.com:RickAstley/MMM-Rick-Roll -b develop" \
   --desc "Never gonna give you up, never gonna let you down"
 
+```
+
+After adding the External Package, it will be found in your database under the "External Packages" category. From here, you can install it like any other MagicMirror package.
+
+```sh
 # then install
 $ mmpm install MMM-Rick-Roll -y
 ```
