@@ -3,10 +3,10 @@
 | Name        | Installation Command           |
 | ----------- | ------------------------------ |
 | `pip3`      | `sudo apt install python3-pip -y` |
-| `nginx`   | `sudo apt install nginx-full -y`     |
+| `nginx`     | `sudo apt install nginx-full -y`     |
 | `curl`      | `sudo apt install curl -y` |
-| `nodejs`   | `curl -sL https://deb.nodesource.com/setup_10.x \| sudo -E bash -`     |
-| `npm`      | (comes bundled with `nodejs`) |
+| `nodejs`    | `curl -sL https://deb.nodesource.com/setup_10.x \| sudo -E bash -`     |
+| `npm`       | (comes bundled with `nodejs`) |
 
 Python `>= 3.7` is a hard dependency. If you do not have Python3.7 or greater installed, installation will fail.
 
