@@ -1,4 +1,4 @@
-Because MMPM is available on PyPI, you can remove the package with `pip`. 
+Because MMPM can be installed through `pip`, it can also be removed through `pip`. 
 
 Remove the GUI first, then the CLI:
 
