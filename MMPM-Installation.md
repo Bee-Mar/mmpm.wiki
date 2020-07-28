@@ -31,8 +31,6 @@ The quickstart without a virtualenv:
 
 ``` sh
 $ pip3 install --user --no-cache-dir mmpm
-$ echo "export PATH=$PATH:~/.local/bin >> ~/.bashrc" # you'll need to add ~/.local/bin to your $PATH, if it is not already
-$ source ~/.bashrc # only needed if you executed the previous command
 $ mmpm install --gui # to install the GUI (you will be prompted for sudo permissions)
 $ mmpm install --autocomplete # to install the CLI auto-completion feature
 $ mmpm install --as-module  # required to hide/show MagicMirror modules
