@@ -47,7 +47,7 @@ $ mmpm install --as-module  # required if you want to hide/show MagicMirror modu
 
 For information about and instructions for the community created Docker image, please refer to https://gitlab.com/khassel/mmpm
 
-**Installation Notes:**
+## Installation Notes
 
 Obviously, MagicMirror is required as well. If you do not have it installed, head over to [Magic Mirror](https://github.com/MichMich/MagicMirror)'s home page for instructions. 
 
