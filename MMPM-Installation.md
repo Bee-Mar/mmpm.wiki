@@ -18,7 +18,7 @@ Using a virtualenv is **STRONGLY** recommended.
 The quickstart guide using a virtualenv:
 
 ``` sh
-$ pip3 install --user virtualenv
+$ pip3 install virtualenv
 $ python3 -m venv ~/.venv
 $ source ~/.venv/bin/activate
 $ pip3 install mmpm
@@ -30,7 +30,7 @@ $ mmpm install --as-module  # required to hide/show MagicMirror modules
 The quickstart without a virtualenv:
 
 ``` sh
-$ pip3 install --user --no-cache-dir mmpm
+$ pip3 install --upgrade --no-cache-dir mmpm
 $ mmpm install --gui # to install the GUI
 $ mmpm install --autocomplete # to install the CLI auto-completion feature
 $ mmpm install --as-module  # required to hide/show MagicMirror modules
