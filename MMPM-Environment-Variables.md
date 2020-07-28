@@ -14,7 +14,7 @@ between them by modifying this value.
 
 ## `MMPM_MAGICMIRROR_URI`
 
-Set this to the IP address of the device hosting MagicMirror, ie. `http://192.168.0.15:8080`. **Do not use the default `http://localhost:8080`**
+Set this to the IP address of the device hosting MagicMirror, which should also be the device MMPM is installed on, ie. `http://192.168.0.15:8080`. **Do not use the default `http://localhost:8080`**
 
 This environment variable is required to see the status of and hide/show MagicMirror modules. See [this page](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules) for configuring the Status, Hide/Show feature.
 
