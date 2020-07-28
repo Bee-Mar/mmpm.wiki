@@ -20,8 +20,8 @@ The quickstart guide for creating a virtualenv:
 
 ``` sh
 $ pip3 install virtualenv --upgrade
-$ python3 -m venv ~/.mmpm-venv
-$ source ~/.mmpm-venv/bin/activate
+$ python3 -m venv ~/mmpm-venv
+$ source ~/mmpm-venv/bin/activate
 ```
 
 Full install of MMPM:
