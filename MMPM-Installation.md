@@ -22,8 +22,8 @@ $ pip3 install virtualenv
 $ python3 -m venv ~/.venv
 $ source ~/.venv/bin/activate
 $ pip3 install mmpm
-$ mmpm install --gui # to install the GUI
-$ mmpm install --autocomplete # to install the CLI auto-completion feature
+$ mmpm install --gui # installs the MMPM web interface
+$ mmpm install --autocomplete # installs the CLI auto-completion feature
 $ mmpm install --as-module  # required to hide/show MagicMirror modules
 ```
 
@@ -31,8 +31,8 @@ The quickstart without a virtualenv:
 
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
-$ mmpm install --gui # to install the GUI
-$ mmpm install --autocomplete # to install the CLI auto-completion feature
+$ mmpm install --gui # installs the MMPM web interface
+$ mmpm install --autocomplete # installs the CLI auto-completion feature
 $ mmpm install --as-module  # required to hide/show MagicMirror modules
 ```
 
