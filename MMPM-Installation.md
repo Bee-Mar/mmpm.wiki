@@ -28,6 +28,7 @@ Installing MMPM (_this is the same with or without a virtualenv_):
 
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
+$ mmpm —migrate # if you previously installed MMPM 1.x
 $ mmpm install --gui # installs the MMPM web interface
 $ mmpm install --autocomplete # installs the CLI auto-completion feature
 $ mmpm install --as-module  # required to hide/show MagicMirror modules
