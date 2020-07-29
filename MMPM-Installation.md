@@ -35,7 +35,7 @@ $ source ~/mmpm-venv/bin/activate
 
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
-$ mmpm —migrate # if you previously installed MMPM 1.x
+$ mmpm --migrate # if you previously installed MMPM 1.x
 $ mmpm install --gui # optional, installs the MMPM web interface
 $ mmpm install --autocomplete # optional, installs the CLI auto-completion feature
 $ mmpm install --as-module  # required if you want to hide/show MagicMirror modules
