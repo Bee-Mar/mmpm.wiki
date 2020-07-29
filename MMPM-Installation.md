@@ -13,12 +13,12 @@ Python `>= 3.7` is a hard dependency. If your Python3 version is less than 3.7, 
 $ pip3 install --upgrade --no-cache-dir mmpm
 $ mmpm install --gui # installs the MMPM web interface
 $ mmpm install --as-module  # required if you want to hide/show MagicMirror modules
-```
 
-These are optional:
-```sh
+# OPTIONAL
 $ mmpm --migrate # if you previously installed MMPM 1.x
 $ mmpm install --autocomplete # installs the CLI auto-completion feature
 ```
 
-**=> Next, configure the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables), then the [hide/show modules feature](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules) <=**
+## Next Steps
+- Configure the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables)
+- Then [hide/show modules feature](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules)
