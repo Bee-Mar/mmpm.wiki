@@ -1,6 +1,6 @@
 ## MMPM CLI and GUI Dependencies
 
-Python `>= 3.7` is a hard dependency. Reference [this article](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu) from PhoenixNAP for instructions on upgrading your Python3 version, if needed.
+Python `>= 3.7` is a hard dependency. If your Python3 version is less than 3.7, see [this article](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu) for instructions on upgrading.
 
 | Dependecy | Ubuntu/Debian/Raspbian Installation             | Arch Linux Installation         |
 |-----------|-------------------------------------------------|---------------------------------|
