@@ -35,7 +35,7 @@ $ mmpm install --as-module  # required if you want to hide/show MagicMirror modu
 These are optional:
 ```sh
 $ mmpm --migrate # if you previously installed MMPM 1.x
-$ mmpm install --autocomplete # optional, installs the CLI auto-completion feature
+$ mmpm install --autocomplete # installs the CLI auto-completion feature
 ```
 
 **=> Next, configure the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables), then the [hide/show modules feature](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules) <=**
