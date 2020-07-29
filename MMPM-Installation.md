@@ -12,7 +12,7 @@ If you need to update your Python3 version, you can reference [this article](htt
 
 - `nginx-full` (Ubuntu) or `nginx-mainline` (Arch)
 - `curl`
-- `nodejs >= 10`
+- `nodejs` >= 10
 - `npm`
 
 
