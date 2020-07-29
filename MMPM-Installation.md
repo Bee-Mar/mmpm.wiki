@@ -32,7 +32,7 @@ $ mmpm install --gui # optional, installs the MMPM web interface
 $ mmpm install --as-module  # required if you want to hide/show MagicMirror modules
 ```
 
-These are all optional:
+These are optional:
 ```sh
 $ mmpm --migrate # if you previously installed MMPM 1.x
 $ mmpm install --autocomplete # optional, installs the CLI auto-completion feature
