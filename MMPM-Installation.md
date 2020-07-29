@@ -12,7 +12,6 @@ If you need to update your Python3 version, you can reference [this article](htt
 
 ## TLDR; How do I install it?
 
-**Installing MMPM:**
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
 $ mmpm install --gui # optional, installs the MMPM web interface
