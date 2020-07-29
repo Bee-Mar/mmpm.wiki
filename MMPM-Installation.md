@@ -1,21 +1,14 @@
-## MMPM CLI and GUI
-
+## MMPM CLI and GUI Requirements
 - `Python3 >= 3.7`
-
 - `Pip3`
-
-Python `>= 3.7` is a hard dependency. If you do not have Python3.7 or greater installed, installation will fail.
-
-If you need to update your Python3 version, you can reference [this article](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu) from PhoenixNAP for installation instructions.
-
-## MMPM GUI
-
 - `nginx-full` (Ubuntu) or `nginx-mainline` (Arch)
 - `curl`
 - `nodejs` >= 10
 - `npm`
 
+Python `>= 3.7` is a hard dependency. If you do not have Python3.7 or greater installed, installation will fail.
 
+If you need to update your Python3 version, you can reference [this article](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu) from PhoenixNAP for installation instructions.
 
 ## TLDR; How do I install it?
 
