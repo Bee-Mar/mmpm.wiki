@@ -3,7 +3,8 @@ Because MMPM can be installed through `pip`, it can also be removed through `pip
 Remove the GUI first, then the CLI:
 
 ```sh
-$ mmpm remove --gui; pip3 uninstall -y mmpm
+$ mmpm remove --gui
+$ pip3 uninstall -y mmpm
 ```
 
 If you installed MMPM within a virtualenv:
