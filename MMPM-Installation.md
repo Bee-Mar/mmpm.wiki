@@ -14,18 +14,7 @@ If you need to update your Python3 version, you can reference [this article](htt
 
 Using a virtualenv is **STRONGLY** recommended to prevent Python dependencies from conflicting.
 
-The quickstart guide for creating a virtualenv:
-
-``` sh
-$ pip3 install virtualenv --upgrade
-$ python3 -m venv ~/mmpm-venv
-$ source ~/mmpm-venv/bin/activate
-```
-
 **Installing MMPM:**
-
-(_this is the same with or without a virtualenv_)
-
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
 $ mmpm install --gui # optional, installs the MMPM web interface
