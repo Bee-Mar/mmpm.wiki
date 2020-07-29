@@ -27,13 +27,3 @@ $ mmpm install --autocomplete # installs the CLI auto-completion feature
 ```
 
 **=> Next, configure the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables), then the [hide/show modules feature](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules) <=**
-
-## [khassel](https://github.com/khassel)'s [Docker Image](https://hub.docker.com/r/karsten13/mmpm/)
-
-For information about and instructions for the community created Docker image, please refer to https://gitlab.com/khassel/mmpm
-
-## Installation Notes
-
-Obviously, MagicMirror is required as well. If you do not have it installed, head over to [Magic Mirror](https://github.com/MichMich/MagicMirror)'s home page for instructions. 
-
-Additionally, you can use `mmpm install --magicmirror` to install `MagicMirror` from the CLI.
