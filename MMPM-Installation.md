@@ -16,7 +16,7 @@ NodeJS >= 10 works as well. The instructions above show how to install version 1
 
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
-$ mmpm install --gui # optional, installs the MMPM web interface
+$ mmpm install --gui # installs the MMPM web interface
 $ mmpm install --as-module  # required if you want to hide/show MagicMirror modules
 ```
 
