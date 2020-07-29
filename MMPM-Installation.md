@@ -12,8 +12,6 @@ If you need to update your Python3 version, you can reference [this article](htt
 
 ## TLDR; How do I install it?
 
-Using a virtualenv is **STRONGLY** recommended to prevent Python dependencies from conflicting.
-
 **Installing MMPM:**
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
