@@ -12,7 +12,7 @@ If you installed MMPM within a virtualenv:
 (Assuming you named your virtualenv `mmpm-venv`, and created it at `~/mmpm-venv`. Replace the path and name as needed.)
 ```sh
 
-$ source ~/venv/bin/activate
+$ source ~/mmpm-venv/bin/activate
 $ mmpm remove --gui
 $ deactivate
 $ rm -rf ~/mmpm-venv
