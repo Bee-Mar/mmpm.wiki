@@ -12,11 +12,12 @@ Python `>= 3.7` is a hard dependency. If your Python3 version is less than 3.7, 
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
 
+# if you previously created "External Module Sources" in MMPM version 1.x
+$ mmpm --migrate
+
+# everything below are optional features that can be enabled
 $ mmpm install --gui # installs the MMPM web interface
 $ mmpm install --as-module  # required if you want to hide/show MagicMirror modules
-
-# OPTIONAL
-$ mmpm --migrate # if you previously installed MMPM 1.x
 $ mmpm install --autocomplete # installs the CLI auto-completion feature
 ```
 
