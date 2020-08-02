@@ -16,7 +16,7 @@ $ pip3 install --user pipx
 $ pipx install mmpm
 ```
 
-### After deciding which approach you'd like to take above, the rest of the installation remains the same
+### After deciding which approach you'd like to take above, the remaining steps mirror [the standard installation](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Installation)
 
 ```sh
 # if you previously created "External Module Sources" in MMPM version 1.x
