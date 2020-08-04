@@ -1,3 +1,3 @@
-If you've encountered the issue where MagicMirror displays upgrades are available for modules, or for MagicMirror itself, but MMPM doesn't reflect this. Please disable or remove the `updatenotification` module within your `config.js`. This issue is related to how MagicMirror checks for updates, and will be resolved in the next release of MagicMirror. 
+If you've encountered the issue where MagicMirror displays upgrades are available for modules or for MagicMirror itself, but MMPM doesn't reflect this. Please disable or remove the `updatenotification` module within your `config.js`. This issue is related to how MagicMirror checks for updates, and will be resolved in the next release of MagicMirror. 
 
 Feel free to see https://github.com/Bee-Mar/mmpm/issues/36 and https://github.com/MichMich/MagicMirror/pull/2100 for reference.
