@@ -13,6 +13,11 @@ If you'd like to install MMPM within a `virtualenv`, or use `pipx`, [read this](
 
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
+$ mmpm --guided-setup
+```
+
+### Only use the instructions below if you do not want to use the `--guided-setup`
+```sh
 
 # if you previously created "External Module Sources" in MMPM version 1.x
 $ mmpm --migrate
