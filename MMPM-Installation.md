@@ -13,7 +13,7 @@ If you'd like to install MMPM within a `virtualenv`, or use `pipx`, [read this](
 
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
-$ mmpm --guided-setup
+$ mmpm --guided-setup # if you would like to use the guided-setup feature
 ```
 
 ### Only use the instructions below if you do not want to use the `--guided-setup`
