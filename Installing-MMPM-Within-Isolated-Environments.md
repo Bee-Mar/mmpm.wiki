@@ -16,4 +16,4 @@ $ pip3 install --user pipx
 $ pipx install mmpm
 ```
 
-### Remaining steps for enabling features and configuring environment variables mirror [the standard installation](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Installation#enabling-features-and-configuring-environment-variables)
+### Next, see [Enabling features and configuring environment variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Installation#enabling-features-and-configuring-environment-variables)
