@@ -16,18 +16,4 @@ $ pip3 install --user pipx
 $ pipx install mmpm
 ```
 
-### After deciding which approach you'd like to take above, the remaining steps mirror [the standard installation](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Installation)
-
-```sh
-# if you previously created "External Module Sources" in MMPM version 1.x
-$ mmpm --migrate
-
-# everything below are optional features that can be enabled
-$ mmpm install --gui # installs the MMPM web interface
-$ mmpm install --as-module  # required if you want to hide/show MagicMirror modules
-$ mmpm install --autocomplete # installs the CLI auto-completion feature
-```
-
-### Finally
-- Configure the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables)
-- Setting up the [hide/show modules feature](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules)
+### After deciding which approach you'd like to take above, the remaining steps mirror [the standard installation](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Installation#enabling-features-and-configuring-environment-variables)
