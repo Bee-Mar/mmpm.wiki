@@ -16,4 +16,4 @@ $ pip3 install --user pipx
 $ pipx install mmpm
 ```
 
-### After deciding which approach you'd like to take above, the remaining steps mirror [the standard installation](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Installation#enabling-features-and-configuring-environment-variables)
+### The remaining steps mirror [the standard installation](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Installation#enabling-features-and-configuring-environment-variables)
