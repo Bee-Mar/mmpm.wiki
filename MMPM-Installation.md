@@ -13,21 +13,23 @@ If you'd like to install MMPM within a `virtualenv`, or use `pipx`, [read this](
 
 ``` sh
 $ pip3 install --upgrade --no-cache-dir mmpm
-$ mmpm --guided-setup # if you would like to use the guided-setup feature
+
+```
+### Enabling features and configuring environment variables
+
+#### You can use the `--guided-setup` option
+```sh
+$ mmpm --guided-setup
 ```
 
-### Only use the instructions below if you do not want to use the `--guided-setup`
+#### Or manually enable the features yourself
 ```sh
-
-# if you previously created "External Module Sources" in MMPM version 1.x
-$ mmpm --migrate
-
-# everything below are optional features that can be enabled
+$ mmpm --migrate # if you previously created "External Module Sources" in MMPM version 1.x
 $ mmpm install --gui # installs the MMPM web interface
 $ mmpm install --as-module  # required if you want to hide/show MagicMirror modules
 $ mmpm install --autocomplete # installs the CLI auto-completion feature
 ```
 
-## Next Steps
+### Please read the following Wiki pages regardless
 - Configure the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables)
 - Setting up the [hide/show modules feature](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules)
