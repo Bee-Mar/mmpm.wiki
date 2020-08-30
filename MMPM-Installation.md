@@ -4,7 +4,7 @@ Python `>= 3.7` is a hard dependency. If your Python3 version is less than 3.7, 
 
 | Dependecy | Ubuntu/Debian/Raspbian Installation             | Arch Linux Installation         |
 |-----------|-------------------------------------------------|---------------------------------|
-| `libffi`  | `sudo apt install -y libffi-dev`                | `sudo pacman -S python-pip`     |
+| `libffi`  | `sudo apt install -y libffi-dev`                | `sudo pacman -S libffi`         |
 | `nginx`   | `sudo apt install -y nginx-full`                | `sudo pacman -S nginx-mainline` |
 
 ## How do I install it?
