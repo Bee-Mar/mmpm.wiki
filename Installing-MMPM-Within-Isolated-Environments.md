@@ -3,16 +3,16 @@ Installing MMPM within a `virtualenv` is strongly recommended, and you can read 
 ### You can manually create a `virtualenv` and install MMPM
 
 ```sh
-$ pip3 install --user virtualenv
+$ python3 -m pip install --user virtualenv
 $ python3 -m venv venv
 $ source venv/bin/activate
-$ pip3 install mmpm
+$ python3 -m pip install mmpm
 ```
 
 ### Or you can use `pipx` to create a `virtualenv` and install MMPM
 
 ```sh
-$ pip3 install --user pipx
+$ python3 -m pip install --user pipx
 $ pipx install mmpm
 ```
 
