@@ -4,7 +4,7 @@ Python `>= 3.7` is a hard dependency. If your Python3 version is less than 3.7, 
 
 | Dependecy | Ubuntu/Debian/Raspbian Installation             | Arch Linux Installation         |
 |-----------|-------------------------------------------------|---------------------------------|
-| `pip3`    | `sudo apt install -y python3-pip`               | `sudo pacman -S python-pip`     |
+| `libffi`  | `sudo apt install -y libffi-dev`                | `sudo pacman -S python-pip`     |
 | `nginx`   | `sudo apt install -y nginx-full`                | `sudo pacman -S nginx-mainline` |
 
 ## How do I install it?
@@ -12,7 +12,7 @@ Python `>= 3.7` is a hard dependency. If your Python3 version is less than 3.7, 
 If you'd like to install MMPM within a `virtualenv`, or use `pipx`, [read this](https://github.com/Bee-Mar/mmpm/wiki/Installing-MMPM-Within-Isolated-Environments). Otherwise, follow the instructions below.
 
 ``` sh
-$ pip3 install --upgrade --no-cache-dir mmpm
+$ python3 -m pip install --upgrade --no-cache-dir mmpm
 
 ```
 ### Enabling features and configuring environment variables
