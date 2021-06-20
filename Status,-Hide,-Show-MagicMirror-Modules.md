@@ -37,7 +37,7 @@ Once the MMPM MagicMirror module is installed, you will need to add it to the mo
      // ... other modules in the array
      // ... more modules
      // now add the MMPM module
-    }
+    {
       module: "mmpm"
     }
 ]
