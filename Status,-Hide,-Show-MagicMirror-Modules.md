@@ -24,7 +24,7 @@ The environment variables can be edited in the CLI using `mmpm open --env`, or i
 
 The MMPM MagicMirror module must be installed for MMPM to retrieve information about active modules.
 
-You can install it through the CLI using `mmpm install --as-module` or through the Control Center tab of the GUI. The button to install the MMPM module is located on the bottom of the middle panel.
+You can install it through the CLI using `mmpm install MMM-mmpm` or through the Control Center tab of the GUI. The button to install the MMPM module is located on the bottom of the middle panel.
 
 Once the MMPM MagicMirror module is installed, you will need to add it to the modules array in `config/config.js`, which can be edited through the CLI using `mmpm open --config`, or in the Config Editor tab of the GUI. You can see an example of the MMPM module added to the modules array below.
 
@@ -38,7 +38,7 @@ Once the MMPM MagicMirror module is installed, you will need to add it to the mo
      // ... more modules
      // now add the MMPM module
     {
-      module: "mmpm"
+      module: "MMM-mmpm"
     }
 ]
 ```
