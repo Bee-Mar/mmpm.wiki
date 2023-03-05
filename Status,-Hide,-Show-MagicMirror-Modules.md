@@ -18,7 +18,7 @@ mmpm remove MMM-mmpm
 
 ## Configuration
 
-### Make sure the value set for the `MMPM_MAGICMIRROR_URI` is correct
+### MMPM Env
 
 You can check your current configuration in the CLI by running `mmpm env`, or in the Control Center of the GUI within the "Environment" section.
 
@@ -38,6 +38,9 @@ See the definitions of the [MMPM Environment Variables](https://github.com/Bee-M
 
 The environment variables can be edited in the CLI using `mmpm open --env`, or in the Config Editor of the GUI. If you are editing the variables in the GUI, you should refresh the page afterwards.
 
+
+### MagicMirror config.js
+
 Once the MMPM MagicMirror module is installed, you will need to add it to the modules array in `config/config.js`, which can be edited through the CLI using `mmpm open --config`, or in the Config Editor tab of the GUI. You can see an example of the MMPM module added to the modules array below.
 
 ```js
@@ -55,7 +58,7 @@ Once the MMPM MagicMirror module is installed, you will need to add it to the mo
 ]
 ```
 
-### Make sure the MagicMirror `ipWhitelist` is correct
+#### `ipWhitelist`
 
 The `ipWhitelist` within `config/config.js` should either be an empty array or contain the specific IP address of the devices you want to connect. You can see an example below of valid configurations.
 
