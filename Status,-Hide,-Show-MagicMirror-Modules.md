@@ -20,11 +20,19 @@ See the definitions of the [MMPM Environment Variables](https://github.com/Bee-M
 
 The environment variables can be edited in the CLI using `mmpm open --env`, or in the Config Editor of the GUI. If you are editing the variables in the GUI, you should refresh the page afterwards.
 
-### Install the MMPM MagicMirror Module
+### Installation
 
 The MMPM MagicMirror module must be installed for MMPM to retrieve information about active modules.
 
-You can install it through the CLI using `mmpm install MMM-mmpm` or through the Control Center tab of the GUI. The button to install the MMPM module is located on the bottom of the middle panel.
+Through the CLI:
+
+```sh
+mmpm install MMM-mmpm
+```
+
+Or search for and install `MMM-mmpm` using the GUI Marketplace.
+
+### Configuration
 
 Once the MMPM MagicMirror module is installed, you will need to add it to the modules array in `config/config.js`, which can be edited through the CLI using `mmpm open --config`, or in the Config Editor tab of the GUI. You can see an example of the MMPM module added to the modules array below.
 
