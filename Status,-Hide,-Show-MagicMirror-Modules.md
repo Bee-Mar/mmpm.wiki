@@ -58,7 +58,7 @@ Once the MMPM MagicMirror module is installed, you will need to add it to the mo
 ]
 ```
 
-### ipWhitelist
+#### ipWhitelist
 
 The `ipWhitelist` within `config/config.js` should either be an empty array or contain the specific IP address of the devices you want to connect. You can see an example below of valid configurations.
 
@@ -81,6 +81,6 @@ var config = {
     // ... more of the config.js below
 ```
 
-### You May Need to Open MagicMirror in your Browser
+#### You May Need to Open MagicMirror in your Browser
 
 After following all the above steps, if you do not see the Active Modules in the Control Center, or `mmpm mm-ctl --status` does not display them, you may need to open your browser to the `MMPM_MAGICMIRROR_URI`. 
