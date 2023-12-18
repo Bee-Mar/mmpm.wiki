@@ -17,13 +17,9 @@ python3 -m pip install --upgrade --no-cache-dir mmpm
 mmpm guided-setup
 ```
 
-#### Or manually enable the features yourself
-```sh
-mmpm ui install -y # install the MMPM UI
-mmpm install MMM-mmpm # install the helper module to work with MagicMirror
-mmpm completion --shell=bash >> ~/.bashrc && source ~/.bashrc # enable tab-completion for bash
-```
+### Removing MMPM
 
-### Please read the following Wiki pages regardless
-- Configure the [MMPM Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables)
-- Setting up the [hide/show modules feature](https://github.com/Bee-Mar/mmpm/wiki/Status,-Hide,-Show-MagicMirror-Modules)
+```sh
+mmpm ui remove -y # if you installed the UI
+pip3 uninstall -y mmpm 
+```
