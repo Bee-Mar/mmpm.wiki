@@ -7,7 +7,7 @@ If your Python3 version is less than 3.8, see [this article](https://phoenixnap.
 ### Installing MMPM
 
 ``` sh
-python3 -m pip install --upgrade --no-cache-dir mmpm
+python3 -m pip install --upgrade mmpm
 
 ```
 ### Enabling features and configuring environment variables
