@@ -1,33 +1,27 @@
 ## MMPM CLI and GUI Dependencies
 
-Python `>= 3.7` is a hard dependency. If your Python3 version is less than 3.7, see [this article](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu) for instructions on upgrading.
+MMPM 4.x.x **requires** `python >= 3.8`. 
 
-| Dependecy | Ubuntu/Debian/Raspbian Installation             | Arch Linux Installation         |
-|-----------|-------------------------------------------------|---------------------------------|
-| `libffi`  | `sudo apt install -y libffi-dev`                | `sudo pacman -S libffi`         |
-| `nginx`   | `sudo apt install -y nginx-full`                | `sudo pacman -S nginx-mainline` |
+If your Python3 version is less than 3.8, see [this article](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu) for instructions on upgrading. Or explore using [pyenv](https://github.com/pyenv/pyenv) or [conda](https://docs.conda.io/projects/conda/en/stable/user-guide/getting-started.html) to use different versions of Python.
 
-## How do I install it?
-
-If you'd like to install MMPM within a `virtualenv`, or use `pipx`, [read this](https://github.com/Bee-Mar/mmpm/wiki/Installing-MMPM-Within-Isolated-Environments). Otherwise, follow the instructions below.
+### Installing MMPM
 
 ``` sh
-$ python3 -m pip install --upgrade --no-cache-dir mmpm
+python3 -m pip install --upgrade --no-cache-dir mmpm
 
 ```
 ### Enabling features and configuring environment variables
 
-#### You can use the `--guided-setup` option
+#### You can use the `guided-setup` option:
 ```sh
-$ mmpm --guided-setup
+mmpm guided-setup
 ```
 
 #### Or manually enable the features yourself
 ```sh
-$ mmpm --migrate # if you previously created "External Module Sources" in MMPM version 1.x
-$ mmpm install --gui # installs the MMPM web interface
-$ mmpm install --as-module  # required if you want to hide/show MagicMirror modules
-$ mmpm install --autocomplete # installs the CLI auto-completion feature
+mmpm ui install -y # install the MMPM UI
+mmpm install MMM-mmpm # install the helper module to work with MagicMirror
+mmpm completion --shell=bash >> ~/.bashrc && source ~/.bashrc # enable tab-completion for bash
 ```
 
 ### Please read the following Wiki pages regardless
