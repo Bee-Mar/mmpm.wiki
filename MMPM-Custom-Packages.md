@@ -1,5 +1,3 @@
-# Managing Custom Packages with MMPM
-
 ### Overview
 Custom Packages in MMPM allow adding private or public packages not listed in the [MagicMirror 3rd Party Wiki](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules). You can install these packages using standard MMPM installation methods after adding them to your database.
 
