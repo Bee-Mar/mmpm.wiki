@@ -1,41 +1,34 @@
-View your current settings by running `mmpm env`, and/or opening the Control Center of the GUI.
+### Viewing and Editing Settings
+- **View Current Settings**: Run `mmpm env`
+- **Edit Settings**: Use `mmpm open --env` command or the Config Editor in the GUI.
 
-Edit the environment variables by running `mmpm open --env`, or using Config Editor of the GUI.
+### Configuration File
+- The settings are stored in `~/.config/mmpm/mmpm-env.json`, allowing for immediate updates in the GUI without a restart.
 
-The environment variables are defined in a JSON file named `~/.config/mmpm/mmpm-env.json` to allow for hot-reloading configuration changes in GUI.
+### Environment Variables
+1. **`MMPM_MAGICMIRROR_ROOT`**:
+   - **Purpose**: Path to MagicMirror installation root.
+   - **Example**: `/home/pi/MagicMirror`.
 
-### `MMPM_MAGICMIRROR_ROOT`
+2. **`MMPM_MAGICMIRROR_URI`**:
+   - **Purpose**: URL of the MagicMirror host (same device as MMPM).
+   - **Example**: `http://192.168.0.15:8080`.
+   - **Note**: Avoid using `http://localhost:8080`.
 
-Set this to the absolute path of the root directory of your MagicMirror
-installation, for example: `/home/pi/MagicMirror`
+3. **`MMPM_MAGICMIRROR_PM2_PROCESS_NAME`**:
+   - **Purpose**: Name of the MagicMirror process in `pm2`.
+   - **Default**: Leave blank if not using `pm2`.
 
-### `MMPM_MAGICMIRROR_URI`
+4. **`MMPM_MAGICMIRROR_DOCKER_COMPOSE_FILE`**:
+   - **Purpose**: Path to `docker-compose.yml` for Docker-managed MagicMirror.
+   - **Default**: Leave blank if not using Docker with `docker-compose`.
 
-Set this to the IP address of the device hosting MagicMirror, which should also be the device MMPM is installed on, ie. `http://192.168.0.15:8080`. 
+5. **`MMPM_IS_DOCKER_IMAGE`**:
+   - **Purpose**: Indicates if MMPM is run as a Docker/docker-compose image.
+   - **Options**: `true` for Docker, `false` otherwise.
+   - **Note**: If `true`, set `MMPM_MAGICMIRROR_PM2_PROCESS_NAME` and `MMPM_MAGICMIRROR_DOCKER_COMPOSE_FILE` to blank.
 
-**Do not use the default `http://localhost:8080`**
-
-### `MMPM_MAGICMIRROR_PM2_PROCESS_NAME`
-
-If you are using `pm2` to manage MagicMirror, set this to the process name being used. If you are not using `pm2`, leave this as an empty string.
-
-### `MMPM_MAGICMIRROR_DOCKER_COMPOSE_FILE`
-
-If you are using the Docker images of MagicMirror with `docker-compose`, set this to the absolute path of the
-`docker-compose.yml` file being used. If you are not using MagicMirror with
-`docker-compose`, leave this as an empty string.
-
-### `MMPM_IS_DOCKER_IMAGE`
-
-If you are using the Docker/docker-compose version of MMPM, set this to `true`, otherwise, leave
-this `false` as shown in the examples below.
-
-If this is set to `true`, set `MMPM_MAGICMIRROR_DOCKER_COMPOSE_FILE` and
-`MMPM_MAGICMIRROR_PM2_PROCESS_NAME` as empty strings.
-
-The MMPM Docker image cannot control MagicMirror through `docker-compose`, `pm2`, or `npm`.
-
-## Example Configurations
+### Example Configurations
 
 - Example Configuration Using docker-compose for Managing MagicMirror
 
