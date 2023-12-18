@@ -5,5 +5,5 @@ sudo systemctl stop mmpm
 sudo systemctl disable mmpm
 rm -rf ~/.config/mmpm/*
 python3 -m pip uninstall mmpm # just to be safe
-python3 -m pip install —-no-cache-dir mmpm
+python3 -m pip install mmpm
 ```
