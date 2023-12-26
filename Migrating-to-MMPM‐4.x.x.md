@@ -7,3 +7,5 @@ rm -rf ~/.config/mmpm/*
 python3 -m pip uninstall mmpm # just to be safe
 python3 -m pip install mmpm
 ```
+
+If you don't need `nginx` installed, please also run `sudo apt purge -y nginx-full` (assuming you've installed that from prior MMPM versions).
