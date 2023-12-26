@@ -22,3 +22,7 @@ You can also execute the following to open your browser directly to the UI:
 ```sh
 mmpm open --ui
 ```
+
+### Additional Notes
+
+Do not open the UI using `localhost:7890`. Either open it using `0.0.0.0:7890` from the computer hosting the UI, or use the IP address displayed from `mmpm ui --url`
