@@ -1,54 +1,50 @@
 ### Overview
-Custom Packages in MMPM allow adding private or public packages not listed in the [MagicMirror 3rd Party Wiki](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules). You can install these packages using standard MMPM installation methods after adding them to your database.
+Custom Packages in MMPM allow adding private or public packages not listed in the [MagicMirror 3rd Party Wiki](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules). Once added to your local database, they can be installed, upgraded, and removed just like any marketplace package.
 
 ### Required Information
-To create a Custom Package, provide its `title`, `author`, `repository`, and `description`. This can be done through the CLI with `mmpm mm-pkg add` or in the GUI under the "Custom Packages" menu.
+Every Custom Package needs a `title`, `author`, `repository` URL, and `description`. You can add one through the CLI with `mmpm custom-pkg add` (alias: `mmpm pkg add`), or in the UI under the "Custom Packages" menu.
 
 ### Adding Custom Packages
 
 #### Interactive Mode
+Run the command with no options and MMPM will prompt you for each field:
+
 ```sh
-mmpm mm-pkg add
+mmpm custom-pkg add
 ```
+
+The repository must be a valid URL beginning with `http://`, `https://`, or `git@` (so private repositories accessed over SSH work too).
 
 #### Single Command Entry
 
 ```sh
-mmpm mm-pkg add \
+mmpm custom-pkg add \
   -t "my-module" \
   -a "my-author" \
   -r "https://github.com/my-author/my-module" \
   -d "my-description"
 ```
 
-You can add private repositories and specific branches. Note the `--repo` (or `-r`) argument.
-
-```sh
-mmpm mm-pkg add \
-  --title "my-module" \
-  --author "my-author" \
-  --repo "https://github.com/my-author/my-module -b develop" \
-  --desc "my-description"
-```
+Long-form flags work as well: `--title`, `--author`, `--repo`, `--desc`. Any field you omit will be prompted for interactively.
 
 ### Installing Custom Packages
 
-Now that you've added a Custom Package to your local database, install it as you normally would:
+Now that the package is in your local database, install it as you normally would:
 
 ```sh
-mmpm install -y my-module
+mmpm add -y my-module      # 'mmpm install' also works
 ```
 
 ### Removing Custom Packages
 
-Uninstall it like you would any other MagicMirror Package:
+Uninstall it like you would any other MagicMirror package:
 
 ```sh
 mmpm remove -y my-module
 ```
 
-Then remove it from the database:
+Then remove it from the database (multiple names accepted; `-y` skips the confirmation prompt):
 
 ```sh
-mmpm mm-pkg remove my-module
+mmpm custom-pkg remove -y my-module
 ```
