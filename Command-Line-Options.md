@@ -162,7 +162,7 @@ mmpm rollback --select MMM-mmpm    # choose a version to roll back to
 
 ### sync
 
-Clone, checkout, and install packages to match the versions recorded in `mmpm.lock`:
+Clone, checkout, and install packages to match the versions recorded in `~/.config/mmpm/mmpm.lock`:
 
 ```sh
 mmpm sync
