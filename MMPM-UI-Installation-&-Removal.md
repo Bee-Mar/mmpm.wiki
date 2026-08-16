@@ -14,13 +14,13 @@ mmpm ui install -y
 This will display the address the MMPM UI is hosted:
 
 ```sh
-mmpm ui --url
+mmpm ui url
 ```
 
 You can also execute the following to open your browser directly to the UI:
 
 ```sh
-mmpm open --ui
+mmpm open ui
 ```
 
 ### Auto-start the UI after Rebooting
