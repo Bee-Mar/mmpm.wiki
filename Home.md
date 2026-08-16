@@ -19,7 +19,7 @@ MMPM is a command line and web-based package manager for [MagicMirror](https://g
 3. **Refresh the package database**: `mmpm update`
 4. **Install something**: `mmpm add MMM-mmpm`
 
-For a quick reference of every subcommand (and their aliases), see [CLI Commands](https://github.com/Bee-Mar/mmpm/wiki/MMPM-CLI-Commands).
+For a quick reference of every subcommand (and their aliases), see [CLI Commands](https://github.com/Bee-Mar/mmpm/wiki/CLI-Commands).
 
 ## Wiki Pages
 
