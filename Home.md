@@ -25,7 +25,7 @@ For a quick reference of every subcommand (and their aliases), see [CLI Commands
 
 | Page | Description |
 |---|---|
-| [CLI Commands](https://github.com/Bee-Mar/mmpm/wiki/MMPM-CLI-Commands) | Reference for all `mmpm` subcommands and aliases |
+| [CLI Commands](https://github.com/Bee-Mar/mmpm/wiki/CLI-Commands) | Reference for all `mmpm` subcommands and aliases |
 | [Environment Variables](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Environment-Variables) | Configuring MMPM via `mmpm-env.json` |
 | [Custom Packages](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Custom-Packages) | Adding private or unlisted packages to your database |
 | [Tab Completion](https://github.com/Bee-Mar/mmpm/wiki/MMPM-CLI-Tab-Completion-Setup) | Enabling shell autocompletion for `mmpm` |
