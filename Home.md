@@ -14,7 +14,7 @@ MMPM is a command line and web-based package manager for [MagicMirror](https://g
 
 ## Getting Started
 
-1. **Install MMPM**: see the [Installation](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Installation) page
+1. **Install MMPM**: see the [Installation](https://github.com/Bee-Mar/mmpm/wiki/MMPM-Installation-&-Removal) page
 2. **Run the guided setup**: `mmpm guided-setup` walks you through configuring MMPM and installing the UI
 3. **Refresh the package database**: `mmpm update`
 4. **Install something**: `mmpm add MMM-mmpm`
